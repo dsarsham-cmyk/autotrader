@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-01T12:04:44.232114+00:00",
+  "last_updated": "2026-12-02T11:11:34.542991+00:00",
   "market_open": false,
   "account": {
-    "equity": 106604.5,
-    "cash": 106604.5,
-    "buying_power": 426418.0,
-    "last_equity": 106604.5,
+    "equity": 106600.27,
+    "cash": 106600.27,
+    "buying_power": 426401.08,
+    "last_equity": 106600.27,
     "day_pnl": 0.0,
     "day_pnl_pct": 0.0,
     "starting_balance": 100000.0
@@ -29,7 +29,7 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-01",
+      "market_date": "2026-12-02",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
@@ -57,7 +57,7 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-01",
+      "market_date": "2026-12-02",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
@@ -97,17 +97,13 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-01",
+      "market_date": "2026-12-02",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-28T17:45:04.037893+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-28T18:19:33.166870+00:00",
       "equity": 107290.64
@@ -2103,9 +2099,40 @@
     {
       "ts": "2026-12-01T12:04:44.232114+00:00",
       "equity": 106604.5
+    },
+    {
+      "ts": "2026-12-02T11:11:34.542991+00:00",
+      "equity": 106600.27
     }
   ],
   "recent_trades": [
+    {
+      "execution_id": "20261201094525355::6d7f0d1d-d2d1-439f-85a6-a45ee7d438ed",
+      "order_id": "7edc05a2-d0a2-4113-860e-fffc6b5b147f",
+      "time": "2026-12-01T14:45:25.355357Z",
+      "symbol": "EWU",
+      "side": "sell",
+      "qty": 52.0,
+      "price": 46.83
+    },
+    {
+      "execution_id": "20261201094523751::d57adedf-0a91-46da-9142-fb96e46793d0",
+      "order_id": "7edc05a2-d0a2-4113-860e-fffc6b5b147f",
+      "time": "2026-12-01T14:45:23.751723Z",
+      "symbol": "EWU",
+      "side": "sell",
+      "qty": 51.0,
+      "price": 46.83
+    },
+    {
+      "execution_id": "20261201093413897::c33e0cf9-b625-4b44-b850-f63a254904a1",
+      "order_id": "815049b6-7a4c-48ac-91ef-6404e7f04b50",
+      "time": "2026-12-01T14:34:13.897788Z",
+      "symbol": "EWU",
+      "side": "buy",
+      "qty": 103.0,
+      "price": 46.87
+    },
     {
       "execution_id": "20261130093823780::ef667860-ab91-4d18-9dc2-5bbf9914a186",
       "order_id": "48e459ee-3d35-4048-a064-7d64f07f8242",
@@ -4148,24 +4175,6 @@
       "side": "buy",
       "qty": 11.0,
       "price": 274.25
-    },
-    {
-      "execution_id": "20261030093337145::a7638478-6b79-4574-872d-08ef1883bbdc",
-      "order_id": "6a413074-9183-48c7-b80e-7bd2c314056e",
-      "time": "2026-10-30T13:33:37.145968Z",
-      "symbol": "TQQQ",
-      "side": "sell",
-      "qty": 31.0,
-      "price": 63.38
-    },
-    {
-      "execution_id": "20261030093102070::05bd9d0c-b9cd-4288-9787-128687efaf0f",
-      "order_id": "4d6134c4-38b3-476a-9cdd-87236a3bc4be",
-      "time": "2026-10-30T13:31:02.070372Z",
-      "symbol": "TQQQ",
-      "side": "buy",
-      "qty": 31.0,
-      "price": 63.73
     }
   ],
   "backtest": {
@@ -4233,7 +4242,7 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-01T12:04:47.529715+00:00",
+    "generated_at": "2026-12-02T11:11:37.889222+00:00",
     "verdict": "promising",
     "good_enough": false,
     "summary": "Safeguards look healthy, but more live history is needed.",
@@ -4245,10 +4254,6 @@
       "observed_weekdays": 23,
       "active_day_pct": 82.6,
       "calendar": [
-        {
-          "date": "2026-11-18",
-          "fills": 5
-        },
         {
           "date": "2026-11-19",
           "fills": 7
@@ -4283,14 +4288,18 @@
         },
         {
           "date": "2026-12-01",
+          "fills": 3
+        },
+        {
+          "date": "2026-12-02",
           "fills": 0
         }
       ],
       "explanation": "The engine checks daily momentum. It may hold or make no trade; daily profit and daily fills are not guaranteed."
     },
     "execution": {
-      "recent_fill_count": 229,
-      "sell_fill_count": 135,
+      "recent_fill_count": 230,
+      "sell_fill_count": 136,
       "churn_count": 0,
       "churn_events": [],
       "open_positions": 0,
@@ -4303,7 +4312,7 @@
         "key": "live_evidence",
         "label": "Enough live evidence",
         "status": "warn",
-        "detail": "23 observed trading days and 135 sell fills. Too early to judge live profitability reliably."
+        "detail": "23 observed trading days and 136 sell fills. Too early to judge live profitability reliably."
       },
       {
         "key": "risk_protection",
@@ -4340,26 +4349,26 @@
   "positions_status": "available",
   "daily_accounting": {
     "status": "calculated",
-    "market_date": "2026-12-01",
-    "generated_at": "2026-12-01T12:04:46.317481+00:00",
+    "market_date": "2026-12-02",
+    "generated_at": "2026-12-02T11:11:36.970958+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-01",
+        "market_date": "2026-12-02",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
       },
       "low": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-01",
+        "market_date": "2026-12-02",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
       },
       "experiment": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-01",
+        "market_date": "2026-12-02",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
@@ -4375,12 +4384,12 @@
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-01T12:04:46.522487+00:00",
-    "coverage_start": "2026-10-30",
+    "past_days_updated_at": "2026-12-02T11:11:37.199816+00:00",
+    "coverage_start": "2026-10-31",
     "days": [
       {
-        "date": "2026-12-01",
-        "equity": 106604.5,
+        "date": "2026-12-02",
+        "equity": 106600.27,
         "day_change": 0.0,
         "day_change_pct": 0.0,
         "status": "latest",
@@ -4390,6 +4399,47 @@
         "execution_count": 0,
         "order_count": 0,
         "executions": []
+      },
+      {
+        "date": "2026-12-01",
+        "equity": 106600.27,
+        "day_change": -4.23,
+        "day_change_pct": -0.004,
+        "status": "closed",
+        "executions_complete": true,
+        "buys": 1,
+        "sells": 2,
+        "execution_count": 3,
+        "order_count": 2,
+        "executions": [
+          {
+            "execution_id": "20261201094525355::6d7f0d1d-d2d1-439f-85a6-a45ee7d438ed",
+            "order_id": "7edc05a2-d0a2-4113-860e-fffc6b5b147f",
+            "time": "2026-12-01T14:45:25.355357Z",
+            "symbol": "EWU",
+            "side": "sell",
+            "qty": 52.0,
+            "price": 46.83
+          },
+          {
+            "execution_id": "20261201094523751::d57adedf-0a91-46da-9142-fb96e46793d0",
+            "order_id": "7edc05a2-d0a2-4113-860e-fffc6b5b147f",
+            "time": "2026-12-01T14:45:23.751723Z",
+            "symbol": "EWU",
+            "side": "sell",
+            "qty": 51.0,
+            "price": 46.83
+          },
+          {
+            "execution_id": "20261201093413897::c33e0cf9-b625-4b44-b850-f63a254904a1",
+            "order_id": "815049b6-7a4c-48ac-91ef-6404e7f04b50",
+            "time": "2026-12-01T14:34:13.897788Z",
+            "symbol": "EWU",
+            "side": "buy",
+            "qty": 103.0,
+            "price": 46.87
+          }
+        ]
       },
       {
         "date": "2026-11-30",
@@ -6404,9 +6454,9 @@
       {
         "date": "2026-11-02",
         "equity": 106770.59,
-        "day_change": -182.16,
-        "day_change_pct": -0.17,
-        "status": "closed",
+        "day_change": null,
+        "day_change_pct": null,
+        "status": "baseline",
         "executions_complete": true,
         "buys": 15,
         "sells": 18,
@@ -6711,41 +6761,36 @@
             "price": 274.25
           }
         ]
-      },
-      {
-        "date": "2026-10-30",
-        "equity": 106952.75,
-        "day_change": null,
-        "day_change_pct": null,
-        "status": "baseline",
-        "executions_complete": true,
-        "buys": 1,
-        "sells": 1,
-        "execution_count": 2,
-        "order_count": 2,
-        "executions": [
-          {
-            "execution_id": "20261030093337145::a7638478-6b79-4574-872d-08ef1883bbdc",
-            "order_id": "6a413074-9183-48c7-b80e-7bd2c314056e",
-            "time": "2026-10-30T13:33:37.145968Z",
-            "symbol": "TQQQ",
-            "side": "sell",
-            "qty": 31.0,
-            "price": 63.38
-          },
-          {
-            "execution_id": "20261030093102070::05bd9d0c-b9cd-4288-9787-128687efaf0f",
-            "order_id": "4d6134c4-38b3-476a-9cdd-87236a3bc4be",
-            "time": "2026-10-30T13:31:02.070372Z",
-            "symbol": "TQQQ",
-            "side": "buy",
-            "qty": 31.0,
-            "price": 63.73
-          }
-        ]
       }
     ],
     "executions": [
+      {
+        "execution_id": "20261201094525355::6d7f0d1d-d2d1-439f-85a6-a45ee7d438ed",
+        "order_id": "7edc05a2-d0a2-4113-860e-fffc6b5b147f",
+        "time": "2026-12-01T14:45:25.355357Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 52.0,
+        "price": 46.83
+      },
+      {
+        "execution_id": "20261201094523751::d57adedf-0a91-46da-9142-fb96e46793d0",
+        "order_id": "7edc05a2-d0a2-4113-860e-fffc6b5b147f",
+        "time": "2026-12-01T14:45:23.751723Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 51.0,
+        "price": 46.83
+      },
+      {
+        "execution_id": "20261201093413897::c33e0cf9-b625-4b44-b850-f63a254904a1",
+        "order_id": "815049b6-7a4c-48ac-91ef-6404e7f04b50",
+        "time": "2026-12-01T14:34:13.897788Z",
+        "symbol": "EWU",
+        "side": "buy",
+        "qty": 103.0,
+        "price": 46.87
+      },
       {
         "execution_id": "20261130093823780::ef667860-ab91-4d18-9dc2-5bbf9914a186",
         "order_id": "48e459ee-3d35-4048-a064-7d64f07f8242",
@@ -8788,30 +8833,12 @@
         "side": "buy",
         "qty": 11.0,
         "price": 274.25
-      },
-      {
-        "execution_id": "20261030093337145::a7638478-6b79-4574-872d-08ef1883bbdc",
-        "order_id": "6a413074-9183-48c7-b80e-7bd2c314056e",
-        "time": "2026-10-30T13:33:37.145968Z",
-        "symbol": "TQQQ",
-        "side": "sell",
-        "qty": 31.0,
-        "price": 63.38
-      },
-      {
-        "execution_id": "20261030093102070::05bd9d0c-b9cd-4288-9787-128687efaf0f",
-        "order_id": "4d6134c4-38b3-476a-9cdd-87236a3bc4be",
-        "time": "2026-10-30T13:31:02.070372Z",
-        "symbol": "TQQQ",
-        "side": "buy",
-        "qty": 31.0,
-        "price": 63.73
       }
     ],
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-01T12:04:41.909423+00:00",
+    "updated_at": "2026-12-02T11:11:33.693240+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -8830,7 +8857,7 @@
     "actions": {},
     "errors": [],
     "verified_stops": 0,
-    "baseline_equity": 106604.5,
+    "baseline_equity": 106600.27,
     "peak_equity": 110658.87,
     "allocations": {
       "HIGH RISK": 0.25,
@@ -8840,47 +8867,47 @@
     "signals": {
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 40
+        "age_seconds": 30
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 30
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 30
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 29
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 29
       },
       "DIA": {
-        "signal": "sell",
-        "age_seconds": 39
+        "signal": "hold",
+        "age_seconds": 29
       },
       "IWM": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 29
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 29
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 29
       },
       "EWU": {
-        "signal": "sell",
-        "age_seconds": 39
+        "signal": "buy",
+        "age_seconds": 29
       },
       "EWG": {
         "signal": "sell",
-        "age_seconds": 39
+        "age_seconds": 29
       }
     },
     "state_persistent": true,
@@ -8888,23 +8915,23 @@
     "category_budgets": {
       "HIGH RISK": {
         "fraction": 0.25,
-        "daily_cap": 26651.12,
+        "daily_cap": 26650.06,
         "committed": 0.0,
-        "remaining": 26651.12,
+        "remaining": 26650.06,
         "exposure": 0
       },
       "LOW RISK": {
         "fraction": 0.5,
-        "daily_cap": 53302.25,
+        "daily_cap": 53300.13,
         "committed": 0.0,
-        "remaining": 53302.25,
+        "remaining": 53300.13,
         "exposure": 0
       },
       "ACTIVE STOCK EXPERIMENT": {
         "fraction": 0.05,
-        "daily_cap": 5330.22,
+        "daily_cap": 5330.01,
         "committed": 0.0,
-        "remaining": 5330.22,
+        "remaining": 5330.01,
         "exposure": 0
       }
     },
@@ -8913,7 +8940,7 @@
     "experiment": {
       "status": "waiting for next eligible market opening",
       "feed": "iex",
-      "updated_at": "2026-12-01T12:04:35.809460+00:00",
+      "updated_at": "2026-12-02T11:11:07.314733+00:00",
       "history_symbols": 20,
       "errors": [],
       "eligible_signals": []
