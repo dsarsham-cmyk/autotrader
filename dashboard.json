@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-05T08:17:53.895310+00:00",
+  "last_updated": "2026-12-05T17:26:28.635182+00:00",
   "market_open": false,
   "account": {
-    "equity": 106550.15,
-    "cash": 106550.15,
-    "buying_power": 426200.6,
-    "last_equity": 106593.39,
-    "day_pnl": -43.24,
-    "day_pnl_pct": -0.041,
+    "equity": 106549.99,
+    "cash": 106549.99,
+    "buying_power": 426199.96,
+    "last_equity": 106549.99,
+    "day_pnl": 0.0,
+    "day_pnl_pct": 0.0,
     "starting_balance": 100000.0
   },
   "scenarios": {
@@ -104,10 +104,6 @@
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-28T20:45:47.428748+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-28T21:16:43.596660+00:00",
       "equity": 107290.64
@@ -2103,6 +2099,10 @@
     {
       "ts": "2026-12-05T08:17:53.895310+00:00",
       "equity": 106550.15
+    },
+    {
+      "ts": "2026-12-05T17:26:28.635182+00:00",
+      "equity": 106549.99
     }
   ],
   "recent_trades": [
@@ -4107,7 +4107,7 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-05T08:17:57.055044+00:00",
+    "generated_at": "2026-12-05T17:26:30.677791+00:00",
     "verdict": "promising",
     "good_enough": false,
     "summary": "Safeguards look healthy, but more live history is needed.",
@@ -4215,7 +4215,7 @@
   "daily_accounting": {
     "status": "calculated",
     "market_date": "2026-12-05",
-    "generated_at": "2026-12-05T08:17:56.048152+00:00",
+    "generated_at": "2026-12-05T17:26:30.320881+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
@@ -4240,7 +4240,7 @@
       }
     },
     "portfolio_day_pnl": 0.0,
-    "unallocated_day_pnl": -43.24,
+    "unallocated_day_pnl": 0.0,
     "buy_executions": 0,
     "sell_executions": 0,
     "executions": [],
@@ -4249,14 +4249,14 @@
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-05T08:17:56.215558+00:00",
+    "past_days_updated_at": "2026-12-05T17:26:30.351881+00:00",
     "coverage_start": "2026-11-03",
     "days": [
       {
         "date": "2026-12-05",
-        "equity": 106550.15,
-        "day_change": -43.24,
-        "day_change_pct": -0.041,
+        "equity": 106549.99,
+        "day_change": 0.0,
+        "day_change_pct": 0.0,
         "status": "latest",
         "executions_complete": true,
         "buys": 0,
@@ -4267,10 +4267,10 @@
       },
       {
         "date": "2026-12-04",
-        "equity": null,
-        "day_change": null,
-        "day_change_pct": null,
-        "status": "missing_equity",
+        "equity": 106549.99,
+        "day_change": -43.4,
+        "day_change_pct": -0.041,
+        "status": "closed",
         "executions_complete": true,
         "buys": 2,
         "sells": 8,
@@ -8448,7 +8448,7 @@
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-05T08:17:49.223242+00:00",
+    "updated_at": "2026-12-05T17:26:19.921418+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -8461,13 +8461,13 @@
     "entry_blocked": false,
     "reason": "",
     "liquidating": null,
-    "daily_pnl_pct": -0.041,
+    "daily_pnl_pct": 0.0,
     "market_open": false,
     "open_positions": 0,
     "actions": {},
     "errors": [],
     "verified_stops": 0,
-    "baseline_equity": 106593.39,
+    "baseline_equity": 106549.99,
     "peak_equity": 110658.87,
     "allocations": {
       "HIGH RISK": 0.25,
@@ -8477,47 +8477,47 @@
     "signals": {
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "DIA": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "IWM": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 53
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 52
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 52
       },
       "EWU": {
         "signal": "buy",
-        "age_seconds": 34
+        "age_seconds": 52
       },
       "EWG": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 52
       }
     },
     "state_persistent": true,
@@ -8525,23 +8525,23 @@
     "category_budgets": {
       "HIGH RISK": {
         "fraction": 0.25,
-        "daily_cap": 26637.53,
+        "daily_cap": 26637.49,
         "committed": 0.0,
-        "remaining": 26637.53,
+        "remaining": 26637.49,
         "exposure": 0
       },
       "LOW RISK": {
         "fraction": 0.5,
-        "daily_cap": 53275.07,
+        "daily_cap": 53274.99,
         "committed": 0.0,
-        "remaining": 53275.07,
+        "remaining": 53274.99,
         "exposure": 0
       },
       "ACTIVE STOCK EXPERIMENT": {
         "fraction": 0.05,
-        "daily_cap": 5327.5,
+        "daily_cap": 5327.49,
         "committed": 0.0,
-        "remaining": 5327.5,
+        "remaining": 5327.49,
         "exposure": 0
       }
     },
@@ -8550,7 +8550,7 @@
     "experiment": {
       "status": "waiting for next eligible market opening",
       "feed": "iex",
-      "updated_at": "2026-12-05T08:17:25.370016+00:00",
+      "updated_at": "2026-12-05T17:26:15.787942+00:00",
       "history_symbols": 20,
       "errors": [],
       "eligible_signals": []
