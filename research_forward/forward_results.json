@@ -49,13 +49,13 @@
     "broker_orders_enabled": false,
     "mode": "After-close replay of future completed sessions; not a live tick execution test"
   },
-  "sessions": 45,
+  "sessions": 46,
   "metrics": {
-    "sessions": 45,
+    "sessions": 46,
     "total_return_pct": -0.23831188630000222,
     "max_close_drawdown_pct": 0.27326858000000787,
     "worst_day_pct": -0.11954388031433227,
-    "mean_daily_pct": -0.005295839777220084,
+    "mean_daily_pct": -0.005180712825541387,
     "profitable_days": 5,
     "days_at_least_1pct": 0
   },
@@ -546,6 +546,17 @@
     },
     {
       "date": "2026-12-07",
+      "equity": 99761.6881137,
+      "pnl": 0.0,
+      "return_pct": 0.0,
+      "worst_intraday_pct": 0.0,
+      "selected": "TSLA",
+      "entry_halted": true,
+      "permanent_halt": false,
+      "guard_events": 0
+    },
+    {
+      "date": "2026-12-08",
       "equity": 99761.6881137,
       "pnl": 0.0,
       "return_pct": 0.0,
@@ -1096,30 +1107,46 @@
       "quantity": 11,
       "limit": 167.42725999999996,
       "stop": 159.061
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "TSLA",
+      "minute": 15,
+      "event": "signal",
+      "relative_volume": 2.031965293254103,
+      "quantity": 9,
+      "limit": 361.836475,
+      "stop": 351.93
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "TSLA",
+      "minute": 16,
+      "event": "fill_rejected"
     }
   ],
   "status": "simulated_forward_observations",
-  "updated_utc": "2026-12-08T07:09:47.807007+00:00",
+  "updated_utc": "2026-12-09T05:54:05.106531+00:00",
   "input_hashes": {
-    "AAPL": "8869f28edda32b70342971d7e826e11e4b21b8d51f1e931a72fca9e7cae01ace",
-    "MSFT": "b150b70b9a7c1acd3a430e3957f2dbb9f2312720136e1ceab59f7043400fdb07",
-    "NVDA": "044048644e450c672e7c04a54b762a300a8a8f12a696ee22e86a3265f036e607",
-    "AMZN": "b79bd3a8e5aa308bf6b15aa8304e5cd246ba714e5139fa1163797b393c3062a2",
-    "META": "e24f6ef40bbd99010b276a1aef71d6f71aba725d187128b0c02468e5f3a99dca",
-    "GOOG": "a0f1f3c5ad3c54a99116a5192201284ee14be52ed0614e35703720b7f62041d5",
-    "TSLA": "2d28da34f6f61f71651bfde04bc8106dbe7133a40acd546e2bd6c24fba1bb786",
-    "AMD": "90dc12d25a73140308484309550410715f55a6062dc5c1a9e03ceb2b9a05955b",
-    "JPM": "ba36deb49a0c65e1b034bc11377fb227be55c031ba5ad770591b7b95b6ae0c3b",
-    "BAC": "70361e47d6b96245f99c3563b1ba788a108351954c3dab34917f9c683b9a98a2",
-    "XOM": "cbc649848bb24a71f0b9aabc89939a7651793a7210bcf0e300088ff4a452915f",
-    "CVX": "abec75ce54aea88d2b1cd5c2b3fa2964944319f5ed0443f9593444e6f78acac7",
-    "WMT": "5062c97807f688e10fe9ddf94596aa36d0b56c68a3ae62783662c50b3d9f007b",
-    "DIS": "7ec7f3f716ad68fc92abd0b371bebc3790782fff501ee66ebbda14a9bb194718",
-    "NFLX": "786a8a7d910bee814b96d3943e58a6355606ffdec06b48af3ef348df9d257cce",
-    "INTC": "38c6acb3a8f43c946295f92ca44e962e6078fda29e6b9b206dcfec074c5ad60f",
-    "UBER": "71945f2ce8142d8d05267af4c0cee7012b1f6964fffd79be88010028c689d392",
-    "PLTR": "afe364a6dcc98dc0033dcd5dbf5317fc9543cc9200f3afd7ff53d42d4e953214",
-    "AVGO": "3b14c5f940f0c669f0eb70f3c79de42f1200ff7d56150a464cf9d5f77d8404b4",
-    "MU": "ad35813d6d9e7413c2ec2ef4ef7505f81bec29bbd8758545741dd4038300e1eb"
+    "AAPL": "3799b6d5d155d61f2a39fb0891f81b22d98f2707ed6cc83462b1bc2a006c66d2",
+    "MSFT": "2e928fd8762b160fe8efe05bfe8b01d0f8883525e38d7ebd0489b540136dbb50",
+    "NVDA": "21997ebdb5fff55770d94e24ad2141292e4acb6d704dbe22be48dcbf34244b8c",
+    "AMZN": "4c24fca372a0d5abcb2a0941edd93b511956ced259f3099aabe8bebcd5b1c91a",
+    "META": "984f3bcde5a7f34c138bc5e3cacfd4b40444838bda36f1a1539013c55e1aaaad",
+    "GOOG": "90c2e39a79b9e69f14058690623de8e33b33be62694c9c248ffd1bc197df6c10",
+    "TSLA": "eabad575ae4dd6fed35c0f742ba977069f1570983d5e6eec4429e7999a033e6e",
+    "AMD": "be8df2bee8efe33b5540367a7a630a1102524f2028d88f484ebf9d17f3b8f70f",
+    "JPM": "d769fab82d3533f3bd63af04811c38fcc0494efd16c528363aa9856734be7426",
+    "BAC": "2da6e3c5d7048bb55ca7245ec13c810b51e261782942ebe325a6fc0df0df4123",
+    "XOM": "3b3f8f68916b7e4b397abf8321a92822de52503f68ec014a5f17c209472eeed2",
+    "CVX": "5df012b91e72c70bb4449bb7bd4dc592041e3ea416ad4cbbb2382ae903cbcc6c",
+    "WMT": "375d9cabdf3912cd3c94d151d29069016894577a03c7af7ebcd2b0e2e806713f",
+    "DIS": "6bb2b25a85e7d0e90001d7f7a9867c39e178240aac77ae3d4404d35b53bc8131",
+    "NFLX": "7a855992d45350edfaa1333c3d097b066e7b27a410cdf4ed7a78786e122b5e29",
+    "INTC": "c120027779152ec8f7b04f5d2694d4d84f54342c0a7f6f7284070bc85a31dab8",
+    "UBER": "aa792167ab041dadfbab7f5b6767d35c60f2c42079a9ae26b5ffced75d1746b5",
+    "PLTR": "94a87c16b8b34d26b4304da8ab43d6a72a0e3aefa037bdf8a9fb1789e4660bad",
+    "AVGO": "bf96e28645d52d026419e8729e237b94b64b7612116e11c3dfa6329304eb9204",
+    "MU": "4484a1bd27b73784d47f895fb69f96434de548c9c29540cc5988c77d387ab4c3"
   }
 }
