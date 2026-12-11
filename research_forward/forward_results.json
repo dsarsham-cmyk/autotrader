@@ -49,13 +49,13 @@
     "broker_orders_enabled": false,
     "mode": "After-close replay of future completed sessions; not a live tick execution test"
   },
-  "sessions": 47,
+  "sessions": 48,
   "metrics": {
-    "sessions": 47,
-    "total_return_pct": -0.23831188630000222,
-    "max_close_drawdown_pct": 0.27326858000000787,
+    "sessions": 48,
+    "total_return_pct": -0.3298913263000025,
+    "max_close_drawdown_pct": 0.3298913263000025,
     "worst_day_pct": -0.11954388031433227,
-    "mean_daily_pct": -0.00507048489308306,
+    "mean_daily_pct": -0.006877312416902111,
     "profitable_days": 5,
     "days_at_least_1pct": 0
   },
@@ -576,6 +576,17 @@
       "entry_halted": true,
       "permanent_halt": false,
       "guard_events": 0
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 99670.1086737,
+      "pnl": -91.57944000000134,
+      "return_pct": -0.09179820603639754,
+      "worst_intraday_pct": -0.09179820603639754,
+      "selected": "AVGO",
+      "entry_halted": true,
+      "permanent_halt": false,
+      "guard_events": 0
     }
   ],
   "trades": [
@@ -776,6 +787,17 @@
       "exit_net": 164.29554000000002,
       "pnl": -34.00847999999965,
       "reason": "end_of_day"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "AVGO",
+      "entry_minute": 6,
+      "exit_minute": 215,
+      "quantity": 8,
+      "entry": 334.44410999999997,
+      "exit_net": 322.99667999999997,
+      "pnl": -91.57943999999998,
+      "reason": "stop"
     }
   ],
   "signals": [
@@ -1134,30 +1156,40 @@
       "symbol": "TSLA",
       "minute": 16,
       "event": "fill_rejected"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "AVGO",
+      "minute": 5,
+      "event": "signal",
+      "relative_volume": 2.4937357446613695,
+      "quantity": 8,
+      "limit": 334.51267849999994,
+      "stop": 323.32
     }
   ],
   "status": "simulated_forward_observations",
-  "updated_utc": "2026-12-10T09:45:45.484812+00:00",
+  "updated_utc": "2026-12-11T10:57:41.492265+00:00",
   "input_hashes": {
-    "AAPL": "a0d1fbdd82c008722cfc7dc3b365c37aad3ca06ea32c940232f4a81db61a5fee",
-    "MSFT": "3948b016800b236bd0d3a7968e955de60a3f024fab9491fa27b69ef35607397c",
-    "NVDA": "e7ec2545ec40956317e5f55838bfb93f095c1b5156de1cd1951f38a6549d1a4a",
-    "AMZN": "b0a894a0ebde89fe9c4f1588fec17322a16808378b4666616338adea377f59a1",
-    "META": "47fd1fa5f291b060f8bcd05b67ae8f59b67f9ce8586a7c36d8ab5fd61c538749",
-    "GOOG": "3bd21f854484452bbd8ebb9e676c198e46c80d8a589aabdbe455823de246506c",
-    "TSLA": "bf3bf05501d388d0996ae9f5b238393f50f29c0f89addc201728e50332749249",
-    "AMD": "6f019e215a707a80173c3203a6fdfe815157ccd42cf760776691eb3a6d52ab91",
-    "JPM": "55f8c0537d8de714c092944cdb817c29e799693aefae96fd8307a962f849cf61",
-    "BAC": "703562845df3636127f64c19b09944ca251959499b0be02a94b7be8061ca4f44",
-    "XOM": "01b13016efda775a353bd000521126cc1663fdb226285e09bd44b231b0506b28",
-    "CVX": "ff9317f3148c1da1fb39ce31f2bb3a91dd573f940ae5a0065f7ac48f145b60f4",
-    "WMT": "2d421f3c459facd4f5d24024578051a8c733724cea370ba9d487883793989222",
-    "DIS": "ecbadae3606725aed6c90864f1001aaded61737aa563baecb611381285759c48",
-    "NFLX": "7224429d8a3b33f196c30275a29b7ef244eb45ecb0858526642ceb6dbab1974a",
-    "INTC": "f4f24b650194780e30e9f969614d18ea657cec65e2676af23ba1135c91973cc8",
-    "UBER": "92dfd045b87a5749be0965d6cbc5a9d018591e9554591e644cf2129a74d80878",
-    "PLTR": "334a8368bd1d3515ac0b112dc7170040b5399c235bd67a19c3c6a64daa666de0",
-    "AVGO": "094916639be976cd2053f4842b3fddfc788d4d91a24f637b5edffc5ab21117c1",
-    "MU": "065ddb2a5a4e4bcab290948fc7eab6418c2c3202c4bbd8014f70e8ed0c784ffd"
+    "AAPL": "a1d937f7d2d9aea137a479775d3fc7d4c240d9920cc7e24ee8f93e84ba4c97ed",
+    "MSFT": "357f59e5db3adabc2763cdc0228b370bf767900073c396c2fdf129c5ddf16512",
+    "NVDA": "6ca637ceeb31255c49b8aa30069381e4219da2b752505af30153b5fceb9c982d",
+    "AMZN": "af637e3b5755043ddc67523ca1ed3f60b268e6c56a12243cd56e53b2bad09204",
+    "META": "6c990aea78554679bb258db8c2e55d3758e0627397daddb29e2c3e6011c69d64",
+    "GOOG": "dfe16a6b31617d20ab7a1ef6e92113357a9cd4b4421af82675c8a8fe5dd17bf9",
+    "TSLA": "bbc4346a13e903a11dacf5b838f2131fa676eed0462bceceb707d8dba914b681",
+    "AMD": "5c0e859e273bb1116c904cd0517ab4afce279d3ad79c568767ffdf334ea7fee2",
+    "JPM": "5b532f6387b0064223180752ea4be930af21b694585b81be5bf54eabc54b0074",
+    "BAC": "69142cd312874e6de9812f56ccca5e900af73e4093e028c9cac817609d82f4e5",
+    "XOM": "164f2dd560e85cbbccc55600dc4a61b19f6a4d7a07b29da28885a16004cb1c94",
+    "CVX": "48b8608ef50801be12e62a4930067f935f1220fa49cf0e5254e674e03678add1",
+    "WMT": "3f3a19c2158ecd61b8fd9c8ca79d46d5113b1a6e6d802eaa4e674df58602b86d",
+    "DIS": "548dad37e95c42a2b3bbe6a7b9e494aa4cd5aeb29e77954d2b38529ace7b23c1",
+    "NFLX": "3026ad822b09232a7aff1c840e2e4b4b29290ab3637c9f7e0de6e1bb2f1fd7dd",
+    "INTC": "bbe5ecf9b065d8b326b6b229c64f0a3b14cc25ee9f6c1168cdde62131675f6e2",
+    "UBER": "be892289bb1f3bf758d6f4e1bfa2eb49d1170f3e6ee00d0a7a5a8dd8afd885cf",
+    "PLTR": "024721658875d33a8a9491488d015b7786a4c3c49ed202cfae5ed3437c3892de",
+    "AVGO": "dcc4415f81604f529438bae9002b2c185e73bfa63446b91dacf88532d598ebf6",
+    "MU": "aacbe8de6c0840c4c7a9414eb5ce563a12078778b9fe841c9652c3e7d1ad8272"
   }
 }
