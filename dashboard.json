@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-14T00:05:05.051550+00:00",
-  "market_open": false,
+  "last_updated": "2026-12-14T14:47:10.484715+00:00",
+  "market_open": true,
   "account": {
-    "equity": 106594.48,
-    "cash": 106594.48,
-    "buying_power": 426377.92,
+    "equity": 106588.15,
+    "cash": 106222.74,
+    "buying_power": 425914.09,
     "last_equity": 106594.48,
-    "day_pnl": 0.0,
-    "day_pnl_pct": 0.0,
+    "day_pnl": -6.33,
+    "day_pnl_pct": -0.006,
     "starting_balance": 100000.0
   },
   "scenarios": {
@@ -29,7 +29,7 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-13",
+      "market_date": "2026-12-14",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
@@ -56,11 +56,20 @@
       "positions": {},
       "market_value": 0,
       "unrealized_pnl": 0,
-      "day_pnl": 0.0,
-      "market_date": "2026-12-13",
-      "daily_buy_executions": 0,
-      "daily_sell_executions": 0,
-      "daily_symbols": []
+      "day_pnl": -5.94,
+      "market_date": "2026-12-14",
+      "daily_buy_executions": 1,
+      "daily_sell_executions": 4,
+      "daily_symbols": [
+        {
+          "symbol": "EWU",
+          "day_pnl": -5.94,
+          "start_qty": 0.0,
+          "current_qty": 0.0,
+          "previous_close": 46.32,
+          "execution_count": 5
+        }
+      ]
     },
     "experiment": {
       "name": "ACTIVE STOCK EXPERIMENT",
@@ -93,21 +102,36 @@
       "max_drawdown_pct": 0.2,
       "starting_equity": 100000.0,
       "max_account_loss_pct": 0.1,
-      "positions": {},
-      "market_value": 0,
-      "unrealized_pnl": 0,
-      "day_pnl": 0.0,
-      "market_date": "2026-12-13",
-      "daily_buy_executions": 0,
+      "positions": {
+        "AVGO": {
+          "qty": 1.0,
+          "entry_price": 365.8,
+          "market_value": 365.405,
+          "unrealized_pnl": -0.395,
+          "unrealized_pnl_pct": -0.108,
+          "current_price": 365.405,
+          "previous_close": 350.8
+        }
+      },
+      "market_value": 365.4,
+      "unrealized_pnl": -0.4,
+      "day_pnl": -0.4,
+      "market_date": "2026-12-14",
+      "daily_buy_executions": 1,
       "daily_sell_executions": 0,
-      "daily_symbols": []
+      "daily_symbols": [
+        {
+          "symbol": "AVGO",
+          "day_pnl": -0.4,
+          "start_qty": 0.0,
+          "current_qty": 1.0,
+          "previous_close": 350.8,
+          "execution_count": 1
+        }
+      ]
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-29T05:16:33.175949+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-29T05:45:36.518941+00:00",
       "equity": 107290.64
@@ -2103,9 +2127,67 @@
     {
       "ts": "2026-12-14T00:05:05.051550+00:00",
       "equity": 106594.48
+    },
+    {
+      "ts": "2026-12-14T14:47:10.484715+00:00",
+      "equity": 106588.15
     }
   ],
   "recent_trades": [
+    {
+      "execution_id": "20261214093947737::18dfc978-6bf2-46ff-8967-fc44d3801e87",
+      "order_id": "f76f3924-ad43-49b0-9bac-8f5104e18708",
+      "time": "2026-12-14T14:39:47.737101Z",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": 1.0,
+      "price": 365.8
+    },
+    {
+      "execution_id": "20261214093843168::c33aea8d-84e9-47b0-9e63-478c3f64e4c6",
+      "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+      "time": "2026-12-14T14:38:43.16874Z",
+      "symbol": "EWU",
+      "side": "sell",
+      "qty": 19.0,
+      "price": 46.28
+    },
+    {
+      "execution_id": "20261214093815426::ee615990-7cb9-4e56-90b6-af41a0b81944",
+      "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+      "time": "2026-12-14T14:38:15.426044Z",
+      "symbol": "EWU",
+      "side": "sell",
+      "qty": 18.0,
+      "price": 46.3
+    },
+    {
+      "execution_id": "20261214093727110::5d13aecc-c5dd-46bd-a935-209fe723dbdd",
+      "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+      "time": "2026-12-14T14:37:27.110203Z",
+      "symbol": "EWU",
+      "side": "sell",
+      "qty": 4.0,
+      "price": 46.34
+    },
+    {
+      "execution_id": "20261214093659358::bb903ae0-805a-4e21-b18e-1d9baaf9c121",
+      "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+      "time": "2026-12-14T14:36:59.358449Z",
+      "symbol": "EWU",
+      "side": "sell",
+      "qty": 27.0,
+      "price": 46.34
+    },
+    {
+      "execution_id": "20261214093450729::ca005b95-d633-4940-9f15-9bb5bf567928",
+      "order_id": "359e6db8-127f-4d0a-a646-0a4d8b34ba8b",
+      "time": "2026-12-14T14:34:50.729236Z",
+      "symbol": "EWU",
+      "side": "buy",
+      "qty": 68.0,
+      "price": 46.4
+    },
     {
       "execution_id": "20261211100621468::fb33b087-e98f-4755-9d97-1047decb55fc",
       "order_id": "a66c4d49-ff9d-40a1-b048-599d10b22191",
@@ -3509,168 +3591,6 @@
       "side": "buy",
       "qty": 39.0,
       "price": 91.4
-    },
-    {
-      "execution_id": "20261111155532184::b0ffc148-3f26-4eff-98fb-8333b0074755",
-      "order_id": "205850d8-c7e6-4bb7-aba6-729f1ab75cc0",
-      "time": "2026-11-11T20:55:32.184397Z",
-      "symbol": "EWU",
-      "side": "sell",
-      "qty": 7.0,
-      "price": 47.88
-    },
-    {
-      "execution_id": "20261111155530571::39873e5d-c024-41e5-a8af-ffe6fbb634c6",
-      "order_id": "7d8d3416-244d-4fe9-871d-850c2c6961bb",
-      "time": "2026-11-11T20:55:30.571484Z",
-      "symbol": "MU",
-      "side": "sell",
-      "qty": 1.0,
-      "price": 808.61
-    },
-    {
-      "execution_id": "20261111155528906::90594cc3-5e40-4a5c-a942-48b5013e5534",
-      "order_id": "205850d8-c7e6-4bb7-aba6-729f1ab75cc0",
-      "time": "2026-11-11T20:55:28.906285Z",
-      "symbol": "EWU",
-      "side": "sell",
-      "qty": 93.0,
-      "price": 47.88
-    },
-    {
-      "execution_id": "20261111155528430::3b101b64-4e70-4923-af4a-cdd66487df8c",
-      "order_id": "7688232c-2a54-4dec-9c12-ae6daa660107",
-      "time": "2026-11-11T20:55:28.430715Z",
-      "symbol": "AMD",
-      "side": "sell",
-      "qty": 1.0,
-      "price": 551.94
-    },
-    {
-      "execution_id": "20261111122725020::abf2ee2f-2557-48a0-84d1-dd80e0a746c8",
-      "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-      "time": "2026-11-11T17:27:25.020469Z",
-      "symbol": "EWJ",
-      "side": "sell",
-      "qty": 14.0,
-      "price": 92.05
-    },
-    {
-      "execution_id": "20261111122724362::8a4c0e4b-6401-43d6-bdd2-459654f6f9d4",
-      "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-      "time": "2026-11-11T17:27:24.362592Z",
-      "symbol": "EWJ",
-      "side": "sell",
-      "qty": 2.0,
-      "price": 92.06
-    },
-    {
-      "execution_id": "20261111122723142::ccb37300-e0e2-4297-b16e-f1943ee0ec7d",
-      "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-      "time": "2026-11-11T17:27:23.142668Z",
-      "symbol": "EWJ",
-      "side": "sell",
-      "qty": 23.0,
-      "price": 92.06
-    },
-    {
-      "execution_id": "20261111122405189::8ff9128c-228c-49df-b297-0542339df9e5",
-      "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-      "time": "2026-11-11T17:24:05.189582Z",
-      "symbol": "EWJ",
-      "side": "buy",
-      "qty": 1.0,
-      "price": 92.1
-    },
-    {
-      "execution_id": "20261111122403816::0576df36-53ce-46dc-856a-299ca9cad4ba",
-      "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-      "time": "2026-11-11T17:24:03.816948Z",
-      "symbol": "EWJ",
-      "side": "buy",
-      "qty": 11.0,
-      "price": 92.1
-    },
-    {
-      "execution_id": "20261111122403314::b050d1c3-6199-4726-a2c5-0d1b030952df",
-      "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-      "time": "2026-11-11T17:24:03.314405Z",
-      "symbol": "EWJ",
-      "side": "buy",
-      "qty": 27.0,
-      "price": 92.1
-    },
-    {
-      "execution_id": "20261111100952754::47b56eae-a8aa-4fe0-bceb-c7165920c3e1",
-      "order_id": "dd9f7c16-2861-4518-8fb7-6ebc76e87973",
-      "time": "2026-11-11T15:09:52.754428Z",
-      "symbol": "AMD",
-      "side": "buy",
-      "qty": 1.0,
-      "price": 543.9
-    },
-    {
-      "execution_id": "20261111095242931::5b28b860-48da-4163-a36d-ab2539181658",
-      "order_id": "a6d853ec-7146-43ff-a3cc-6b663a42aacd",
-      "time": "2026-11-11T14:52:42.931485Z",
-      "symbol": "MU",
-      "side": "buy",
-      "qty": 1.0,
-      "price": 782.6
-    },
-    {
-      "execution_id": "20261111093552804::7af13d94-bdb1-4d20-9765-520553619e85",
-      "order_id": "ad1bc71b-4609-4118-bd04-c7903ac77851",
-      "time": "2026-11-11T14:35:52.804274Z",
-      "symbol": "EWG",
-      "side": "sell",
-      "qty": 47.0,
-      "price": 42.64
-    },
-    {
-      "execution_id": "20261111093550585::2559caf8-b31f-469e-b85a-66f44f3cc0a8",
-      "order_id": "ad1bc71b-4609-4118-bd04-c7903ac77851",
-      "time": "2026-11-11T14:35:50.585279Z",
-      "symbol": "EWG",
-      "side": "sell",
-      "qty": 16.0,
-      "price": 42.64
-    },
-    {
-      "execution_id": "20261111093411015::9298a091-63ee-4086-89be-bb2a724a0477",
-      "order_id": "973edfc9-7caa-4eba-a333-7c7d1efc8447",
-      "time": "2026-11-11T14:34:11.015301Z",
-      "symbol": "EZU",
-      "side": "sell",
-      "qty": 62.0,
-      "price": 67.23
-    },
-    {
-      "execution_id": "20261111093331348::f299bd8a-864c-4c9a-92ae-7a0a557504a6",
-      "order_id": "1d973678-c16e-44e8-bd2c-16e041e32c0e",
-      "time": "2026-11-11T14:33:31.348864Z",
-      "symbol": "EWG",
-      "side": "buy",
-      "qty": 63.0,
-      "price": 42.69
-    },
-    {
-      "execution_id": "20261111093249165::1ffb0598-df3d-49de-869d-6451c0dc173e",
-      "order_id": "d91ae24a-8905-4d47-834f-4825a2caade1",
-      "time": "2026-11-11T14:32:49.165572Z",
-      "symbol": "EWU",
-      "side": "buy",
-      "qty": 100.0,
-      "price": 47.6
-    },
-    {
-      "execution_id": "20261111093220180::cfcda186-1d64-46f4-be66-009565af3c50",
-      "order_id": "369f0482-20e6-4af2-9b8c-765820cc848a",
-      "time": "2026-11-11T14:32:20.180695Z",
-      "symbol": "EZU",
-      "side": "buy",
-      "qty": 62.0,
-      "price": 67.5
     }
   ],
   "backtest": {
@@ -3738,22 +3658,18 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-14T00:05:08.718429+00:00",
+    "generated_at": "2026-12-14T14:47:14.679881+00:00",
     "verdict": "promising",
     "good_enough": false,
     "summary": "Safeguards look healthy, but more live history is needed.",
     "cadence": {
       "uses_daily_bars": true,
       "guaranteed_daily_trade": false,
-      "fills_today": 0,
+      "fills_today": 6,
       "active_days": 20,
       "observed_weekdays": 23,
       "active_day_pct": 87.0,
       "calendar": [
-        {
-          "date": "2026-11-30",
-          "fills": 5
-        },
         {
           "date": "2026-12-01",
           "fills": 3
@@ -3789,32 +3705,36 @@
         {
           "date": "2026-12-11",
           "fills": 2
+        },
+        {
+          "date": "2026-12-14",
+          "fills": 6
         }
       ],
       "explanation": "The engine checks daily momentum. It may hold or make no trade; daily profit and daily fills are not guaranteed."
     },
     "execution": {
-      "recent_fill_count": 174,
-      "sell_fill_count": 109,
+      "recent_fill_count": 162,
+      "sell_fill_count": 103,
       "churn_count": 0,
       "churn_events": [],
-      "open_positions": 0,
-      "protected_positions": 0,
+      "open_positions": 1,
+      "protected_positions": 1,
       "simple_buy_orders": 0,
-      "bracket_buy_orders": 13
+      "bracket_buy_orders": 11
     },
     "checks": [
       {
         "key": "live_evidence",
         "label": "Enough live evidence",
         "status": "warn",
-        "detail": "23 observed trading days and 109 sell fills. Too early to judge live profitability reliably."
+        "detail": "23 observed trading days and 103 sell fills. Too early to judge live profitability reliably."
       },
       {
         "key": "risk_protection",
         "label": "Broker-side protection",
         "status": "good",
-        "detail": "0 of 0 open positions have an active broker-side stop order. Recent filled buys: 13 bracket/OTO, 0 simple."
+        "detail": "1 of 1 open positions have an active broker-side stop order. Recent filled buys: 11 bracket/OTO, 0 simple."
       },
       {
         "key": "execution_churn",
@@ -3845,56 +3765,184 @@
   "positions_status": "available",
   "daily_accounting": {
     "status": "calculated",
-    "market_date": "2026-12-13",
-    "generated_at": "2026-12-14T00:05:07.439347+00:00",
+    "market_date": "2026-12-14",
+    "generated_at": "2026-12-14T14:47:12.884785+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-13",
+        "market_date": "2026-12-14",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
       },
       "low": {
-        "day_pnl": 0.0,
-        "market_date": "2026-12-13",
-        "daily_buy_executions": 0,
-        "daily_sell_executions": 0,
-        "daily_symbols": []
+        "day_pnl": -5.94,
+        "market_date": "2026-12-14",
+        "daily_buy_executions": 1,
+        "daily_sell_executions": 4,
+        "daily_symbols": [
+          {
+            "symbol": "EWU",
+            "day_pnl": -5.94,
+            "start_qty": 0.0,
+            "current_qty": 0.0,
+            "previous_close": 46.32,
+            "execution_count": 5
+          }
+        ]
       },
       "experiment": {
-        "day_pnl": 0.0,
-        "market_date": "2026-12-13",
-        "daily_buy_executions": 0,
+        "day_pnl": -0.4,
+        "market_date": "2026-12-14",
+        "daily_buy_executions": 1,
         "daily_sell_executions": 0,
-        "daily_symbols": []
+        "daily_symbols": [
+          {
+            "symbol": "AVGO",
+            "day_pnl": -0.4,
+            "start_qty": 0.0,
+            "current_qty": 1.0,
+            "previous_close": 350.8,
+            "execution_count": 1
+          }
+        ]
       }
     },
-    "portfolio_day_pnl": 0.0,
-    "unallocated_day_pnl": 0.0,
-    "buy_executions": 0,
-    "sell_executions": 0,
-    "executions": [],
+    "portfolio_day_pnl": -6.34,
+    "unallocated_day_pnl": 0.01,
+    "buy_executions": 2,
+    "sell_executions": 4,
+    "executions": [
+      {
+        "execution_id": "20261214093947737::18dfc978-6bf2-46ff-8967-fc44d3801e87",
+        "order_id": "f76f3924-ad43-49b0-9bac-8f5104e18708",
+        "time": "2026-12-14T14:39:47.737101Z",
+        "symbol": "AVGO",
+        "side": "buy",
+        "qty": 1.0,
+        "price": 365.8
+      },
+      {
+        "execution_id": "20261214093843168::c33aea8d-84e9-47b0-9e63-478c3f64e4c6",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:38:43.16874Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 19.0,
+        "price": 46.28
+      },
+      {
+        "execution_id": "20261214093815426::ee615990-7cb9-4e56-90b6-af41a0b81944",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:38:15.426044Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 18.0,
+        "price": 46.3
+      },
+      {
+        "execution_id": "20261214093727110::5d13aecc-c5dd-46bd-a935-209fe723dbdd",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:37:27.110203Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 4.0,
+        "price": 46.34
+      },
+      {
+        "execution_id": "20261214093659358::bb903ae0-805a-4e21-b18e-1d9baaf9c121",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:36:59.358449Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 27.0,
+        "price": 46.34
+      },
+      {
+        "execution_id": "20261214093450729::ca005b95-d633-4940-9f15-9bb5bf567928",
+        "order_id": "359e6db8-127f-4d0a-a646-0a4d8b34ba8b",
+        "time": "2026-12-14T14:34:50.729236Z",
+        "symbol": "EWU",
+        "side": "buy",
+        "qty": 68.0,
+        "price": 46.4
+      }
+    ],
     "note": "Daily marked trading P&L, including today's closed trades. Fees, dividends, transfers, unassigned assets and sampling differences remain in the unallocated account change; not guaranteed net profit."
   },
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-14T00:05:07.696951+00:00",
-    "coverage_start": "2026-11-11",
+    "past_days_updated_at": "2026-12-14T14:47:13.754493+00:00",
+    "coverage_start": "2026-11-12",
     "days": [
       {
-        "date": "2026-12-13",
-        "equity": 106594.48,
-        "day_change": 0.0,
-        "day_change_pct": 0.0,
-        "status": "latest",
+        "date": "2026-12-14",
+        "equity": 106588.15,
+        "day_change": -6.33,
+        "day_change_pct": -0.006,
+        "status": "intraday",
         "executions_complete": true,
-        "buys": 0,
-        "sells": 0,
-        "execution_count": 0,
-        "order_count": 0,
-        "executions": []
+        "buys": 2,
+        "sells": 4,
+        "execution_count": 6,
+        "order_count": 3,
+        "executions": [
+          {
+            "execution_id": "20261214093947737::18dfc978-6bf2-46ff-8967-fc44d3801e87",
+            "order_id": "f76f3924-ad43-49b0-9bac-8f5104e18708",
+            "time": "2026-12-14T14:39:47.737101Z",
+            "symbol": "AVGO",
+            "side": "buy",
+            "qty": 1.0,
+            "price": 365.8
+          },
+          {
+            "execution_id": "20261214093843168::c33aea8d-84e9-47b0-9e63-478c3f64e4c6",
+            "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+            "time": "2026-12-14T14:38:43.16874Z",
+            "symbol": "EWU",
+            "side": "sell",
+            "qty": 19.0,
+            "price": 46.28
+          },
+          {
+            "execution_id": "20261214093815426::ee615990-7cb9-4e56-90b6-af41a0b81944",
+            "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+            "time": "2026-12-14T14:38:15.426044Z",
+            "symbol": "EWU",
+            "side": "sell",
+            "qty": 18.0,
+            "price": 46.3
+          },
+          {
+            "execution_id": "20261214093727110::5d13aecc-c5dd-46bd-a935-209fe723dbdd",
+            "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+            "time": "2026-12-14T14:37:27.110203Z",
+            "symbol": "EWU",
+            "side": "sell",
+            "qty": 4.0,
+            "price": 46.34
+          },
+          {
+            "execution_id": "20261214093659358::bb903ae0-805a-4e21-b18e-1d9baaf9c121",
+            "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+            "time": "2026-12-14T14:36:59.358449Z",
+            "symbol": "EWU",
+            "side": "sell",
+            "qty": 27.0,
+            "price": 46.34
+          },
+          {
+            "execution_id": "20261214093450729::ca005b95-d633-4940-9f15-9bb5bf567928",
+            "order_id": "359e6db8-127f-4d0a-a646-0a4d8b34ba8b",
+            "time": "2026-12-14T14:34:50.729236Z",
+            "symbol": "EWU",
+            "side": "buy",
+            "qty": 68.0,
+            "price": 46.4
+          }
+        ]
       },
       {
         "date": "2026-12-11",
@@ -5013,9 +5061,9 @@
       {
         "date": "2026-11-16",
         "equity": 106630.39,
-        "day_change": -186.16,
-        "day_change_pct": -0.174,
-        "status": "closed",
+        "day_change": null,
+        "day_change_pct": null,
+        "status": "baseline",
         "executions_complete": true,
         "buys": 6,
         "sells": 14,
@@ -5206,10 +5254,10 @@
       },
       {
         "date": "2026-11-13",
-        "equity": 106816.55,
-        "day_change": -14.79,
-        "day_change_pct": -0.014,
-        "status": "closed",
+        "equity": null,
+        "day_change": null,
+        "day_change_pct": null,
+        "status": "missing_equity",
         "executions_complete": true,
         "buys": 3,
         "sells": 7,
@@ -5310,10 +5358,10 @@
       },
       {
         "date": "2026-11-12",
-        "equity": 106831.34,
-        "day_change": -31.46,
-        "day_change_pct": -0.029,
-        "status": "closed",
+        "equity": null,
+        "day_change": null,
+        "day_change_pct": null,
+        "status": "missing_equity",
         "executions_complete": true,
         "buys": 13,
         "sells": 17,
@@ -5591,185 +5639,63 @@
             "price": 91.4
           }
         ]
-      },
-      {
-        "date": "2026-11-11",
-        "equity": 106862.8,
-        "day_change": null,
-        "day_change_pct": null,
-        "status": "baseline",
-        "executions_complete": true,
-        "buys": 8,
-        "sells": 10,
-        "execution_count": 18,
-        "order_count": 12,
-        "executions": [
-          {
-            "execution_id": "20261111155532184::b0ffc148-3f26-4eff-98fb-8333b0074755",
-            "order_id": "205850d8-c7e6-4bb7-aba6-729f1ab75cc0",
-            "time": "2026-11-11T20:55:32.184397Z",
-            "symbol": "EWU",
-            "side": "sell",
-            "qty": 7.0,
-            "price": 47.88
-          },
-          {
-            "execution_id": "20261111155530571::39873e5d-c024-41e5-a8af-ffe6fbb634c6",
-            "order_id": "7d8d3416-244d-4fe9-871d-850c2c6961bb",
-            "time": "2026-11-11T20:55:30.571484Z",
-            "symbol": "MU",
-            "side": "sell",
-            "qty": 1.0,
-            "price": 808.61
-          },
-          {
-            "execution_id": "20261111155528906::90594cc3-5e40-4a5c-a942-48b5013e5534",
-            "order_id": "205850d8-c7e6-4bb7-aba6-729f1ab75cc0",
-            "time": "2026-11-11T20:55:28.906285Z",
-            "symbol": "EWU",
-            "side": "sell",
-            "qty": 93.0,
-            "price": 47.88
-          },
-          {
-            "execution_id": "20261111155528430::3b101b64-4e70-4923-af4a-cdd66487df8c",
-            "order_id": "7688232c-2a54-4dec-9c12-ae6daa660107",
-            "time": "2026-11-11T20:55:28.430715Z",
-            "symbol": "AMD",
-            "side": "sell",
-            "qty": 1.0,
-            "price": 551.94
-          },
-          {
-            "execution_id": "20261111122725020::abf2ee2f-2557-48a0-84d1-dd80e0a746c8",
-            "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-            "time": "2026-11-11T17:27:25.020469Z",
-            "symbol": "EWJ",
-            "side": "sell",
-            "qty": 14.0,
-            "price": 92.05
-          },
-          {
-            "execution_id": "20261111122724362::8a4c0e4b-6401-43d6-bdd2-459654f6f9d4",
-            "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-            "time": "2026-11-11T17:27:24.362592Z",
-            "symbol": "EWJ",
-            "side": "sell",
-            "qty": 2.0,
-            "price": 92.06
-          },
-          {
-            "execution_id": "20261111122723142::ccb37300-e0e2-4297-b16e-f1943ee0ec7d",
-            "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-            "time": "2026-11-11T17:27:23.142668Z",
-            "symbol": "EWJ",
-            "side": "sell",
-            "qty": 23.0,
-            "price": 92.06
-          },
-          {
-            "execution_id": "20261111122405189::8ff9128c-228c-49df-b297-0542339df9e5",
-            "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-            "time": "2026-11-11T17:24:05.189582Z",
-            "symbol": "EWJ",
-            "side": "buy",
-            "qty": 1.0,
-            "price": 92.1
-          },
-          {
-            "execution_id": "20261111122403816::0576df36-53ce-46dc-856a-299ca9cad4ba",
-            "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-            "time": "2026-11-11T17:24:03.816948Z",
-            "symbol": "EWJ",
-            "side": "buy",
-            "qty": 11.0,
-            "price": 92.1
-          },
-          {
-            "execution_id": "20261111122403314::b050d1c3-6199-4726-a2c5-0d1b030952df",
-            "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-            "time": "2026-11-11T17:24:03.314405Z",
-            "symbol": "EWJ",
-            "side": "buy",
-            "qty": 27.0,
-            "price": 92.1
-          },
-          {
-            "execution_id": "20261111100952754::47b56eae-a8aa-4fe0-bceb-c7165920c3e1",
-            "order_id": "dd9f7c16-2861-4518-8fb7-6ebc76e87973",
-            "time": "2026-11-11T15:09:52.754428Z",
-            "symbol": "AMD",
-            "side": "buy",
-            "qty": 1.0,
-            "price": 543.9
-          },
-          {
-            "execution_id": "20261111095242931::5b28b860-48da-4163-a36d-ab2539181658",
-            "order_id": "a6d853ec-7146-43ff-a3cc-6b663a42aacd",
-            "time": "2026-11-11T14:52:42.931485Z",
-            "symbol": "MU",
-            "side": "buy",
-            "qty": 1.0,
-            "price": 782.6
-          },
-          {
-            "execution_id": "20261111093552804::7af13d94-bdb1-4d20-9765-520553619e85",
-            "order_id": "ad1bc71b-4609-4118-bd04-c7903ac77851",
-            "time": "2026-11-11T14:35:52.804274Z",
-            "symbol": "EWG",
-            "side": "sell",
-            "qty": 47.0,
-            "price": 42.64
-          },
-          {
-            "execution_id": "20261111093550585::2559caf8-b31f-469e-b85a-66f44f3cc0a8",
-            "order_id": "ad1bc71b-4609-4118-bd04-c7903ac77851",
-            "time": "2026-11-11T14:35:50.585279Z",
-            "symbol": "EWG",
-            "side": "sell",
-            "qty": 16.0,
-            "price": 42.64
-          },
-          {
-            "execution_id": "20261111093411015::9298a091-63ee-4086-89be-bb2a724a0477",
-            "order_id": "973edfc9-7caa-4eba-a333-7c7d1efc8447",
-            "time": "2026-11-11T14:34:11.015301Z",
-            "symbol": "EZU",
-            "side": "sell",
-            "qty": 62.0,
-            "price": 67.23
-          },
-          {
-            "execution_id": "20261111093331348::f299bd8a-864c-4c9a-92ae-7a0a557504a6",
-            "order_id": "1d973678-c16e-44e8-bd2c-16e041e32c0e",
-            "time": "2026-11-11T14:33:31.348864Z",
-            "symbol": "EWG",
-            "side": "buy",
-            "qty": 63.0,
-            "price": 42.69
-          },
-          {
-            "execution_id": "20261111093249165::1ffb0598-df3d-49de-869d-6451c0dc173e",
-            "order_id": "d91ae24a-8905-4d47-834f-4825a2caade1",
-            "time": "2026-11-11T14:32:49.165572Z",
-            "symbol": "EWU",
-            "side": "buy",
-            "qty": 100.0,
-            "price": 47.6
-          },
-          {
-            "execution_id": "20261111093220180::cfcda186-1d64-46f4-be66-009565af3c50",
-            "order_id": "369f0482-20e6-4af2-9b8c-765820cc848a",
-            "time": "2026-11-11T14:32:20.180695Z",
-            "symbol": "EZU",
-            "side": "buy",
-            "qty": 62.0,
-            "price": 67.5
-          }
-        ]
       }
     ],
     "executions": [
+      {
+        "execution_id": "20261214093947737::18dfc978-6bf2-46ff-8967-fc44d3801e87",
+        "order_id": "f76f3924-ad43-49b0-9bac-8f5104e18708",
+        "time": "2026-12-14T14:39:47.737101Z",
+        "symbol": "AVGO",
+        "side": "buy",
+        "qty": 1.0,
+        "price": 365.8
+      },
+      {
+        "execution_id": "20261214093843168::c33aea8d-84e9-47b0-9e63-478c3f64e4c6",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:38:43.16874Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 19.0,
+        "price": 46.28
+      },
+      {
+        "execution_id": "20261214093815426::ee615990-7cb9-4e56-90b6-af41a0b81944",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:38:15.426044Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 18.0,
+        "price": 46.3
+      },
+      {
+        "execution_id": "20261214093727110::5d13aecc-c5dd-46bd-a935-209fe723dbdd",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:37:27.110203Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 4.0,
+        "price": 46.34
+      },
+      {
+        "execution_id": "20261214093659358::bb903ae0-805a-4e21-b18e-1d9baaf9c121",
+        "order_id": "7d3a0848-bca4-4d42-9df8-58fe50a4ef8b",
+        "time": "2026-12-14T14:36:59.358449Z",
+        "symbol": "EWU",
+        "side": "sell",
+        "qty": 27.0,
+        "price": 46.34
+      },
+      {
+        "execution_id": "20261214093450729::ca005b95-d633-4940-9f15-9bb5bf567928",
+        "order_id": "359e6db8-127f-4d0a-a646-0a4d8b34ba8b",
+        "time": "2026-12-14T14:34:50.729236Z",
+        "symbol": "EWU",
+        "side": "buy",
+        "qty": 68.0,
+        "price": 46.4
+      },
       {
         "execution_id": "20261211100621468::fb33b087-e98f-4755-9d97-1047decb55fc",
         "order_id": "a66c4d49-ff9d-40a1-b048-599d10b22191",
@@ -7173,174 +7099,12 @@
         "side": "buy",
         "qty": 39.0,
         "price": 91.4
-      },
-      {
-        "execution_id": "20261111155532184::b0ffc148-3f26-4eff-98fb-8333b0074755",
-        "order_id": "205850d8-c7e6-4bb7-aba6-729f1ab75cc0",
-        "time": "2026-11-11T20:55:32.184397Z",
-        "symbol": "EWU",
-        "side": "sell",
-        "qty": 7.0,
-        "price": 47.88
-      },
-      {
-        "execution_id": "20261111155530571::39873e5d-c024-41e5-a8af-ffe6fbb634c6",
-        "order_id": "7d8d3416-244d-4fe9-871d-850c2c6961bb",
-        "time": "2026-11-11T20:55:30.571484Z",
-        "symbol": "MU",
-        "side": "sell",
-        "qty": 1.0,
-        "price": 808.61
-      },
-      {
-        "execution_id": "20261111155528906::90594cc3-5e40-4a5c-a942-48b5013e5534",
-        "order_id": "205850d8-c7e6-4bb7-aba6-729f1ab75cc0",
-        "time": "2026-11-11T20:55:28.906285Z",
-        "symbol": "EWU",
-        "side": "sell",
-        "qty": 93.0,
-        "price": 47.88
-      },
-      {
-        "execution_id": "20261111155528430::3b101b64-4e70-4923-af4a-cdd66487df8c",
-        "order_id": "7688232c-2a54-4dec-9c12-ae6daa660107",
-        "time": "2026-11-11T20:55:28.430715Z",
-        "symbol": "AMD",
-        "side": "sell",
-        "qty": 1.0,
-        "price": 551.94
-      },
-      {
-        "execution_id": "20261111122725020::abf2ee2f-2557-48a0-84d1-dd80e0a746c8",
-        "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-        "time": "2026-11-11T17:27:25.020469Z",
-        "symbol": "EWJ",
-        "side": "sell",
-        "qty": 14.0,
-        "price": 92.05
-      },
-      {
-        "execution_id": "20261111122724362::8a4c0e4b-6401-43d6-bdd2-459654f6f9d4",
-        "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-        "time": "2026-11-11T17:27:24.362592Z",
-        "symbol": "EWJ",
-        "side": "sell",
-        "qty": 2.0,
-        "price": 92.06
-      },
-      {
-        "execution_id": "20261111122723142::ccb37300-e0e2-4297-b16e-f1943ee0ec7d",
-        "order_id": "9db19f82-8204-417d-942f-aa84f0b75861",
-        "time": "2026-11-11T17:27:23.142668Z",
-        "symbol": "EWJ",
-        "side": "sell",
-        "qty": 23.0,
-        "price": 92.06
-      },
-      {
-        "execution_id": "20261111122405189::8ff9128c-228c-49df-b297-0542339df9e5",
-        "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-        "time": "2026-11-11T17:24:05.189582Z",
-        "symbol": "EWJ",
-        "side": "buy",
-        "qty": 1.0,
-        "price": 92.1
-      },
-      {
-        "execution_id": "20261111122403816::0576df36-53ce-46dc-856a-299ca9cad4ba",
-        "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-        "time": "2026-11-11T17:24:03.816948Z",
-        "symbol": "EWJ",
-        "side": "buy",
-        "qty": 11.0,
-        "price": 92.1
-      },
-      {
-        "execution_id": "20261111122403314::b050d1c3-6199-4726-a2c5-0d1b030952df",
-        "order_id": "7be08e59-6f4f-47e4-8fec-99ac259cf8aa",
-        "time": "2026-11-11T17:24:03.314405Z",
-        "symbol": "EWJ",
-        "side": "buy",
-        "qty": 27.0,
-        "price": 92.1
-      },
-      {
-        "execution_id": "20261111100952754::47b56eae-a8aa-4fe0-bceb-c7165920c3e1",
-        "order_id": "dd9f7c16-2861-4518-8fb7-6ebc76e87973",
-        "time": "2026-11-11T15:09:52.754428Z",
-        "symbol": "AMD",
-        "side": "buy",
-        "qty": 1.0,
-        "price": 543.9
-      },
-      {
-        "execution_id": "20261111095242931::5b28b860-48da-4163-a36d-ab2539181658",
-        "order_id": "a6d853ec-7146-43ff-a3cc-6b663a42aacd",
-        "time": "2026-11-11T14:52:42.931485Z",
-        "symbol": "MU",
-        "side": "buy",
-        "qty": 1.0,
-        "price": 782.6
-      },
-      {
-        "execution_id": "20261111093552804::7af13d94-bdb1-4d20-9765-520553619e85",
-        "order_id": "ad1bc71b-4609-4118-bd04-c7903ac77851",
-        "time": "2026-11-11T14:35:52.804274Z",
-        "symbol": "EWG",
-        "side": "sell",
-        "qty": 47.0,
-        "price": 42.64
-      },
-      {
-        "execution_id": "20261111093550585::2559caf8-b31f-469e-b85a-66f44f3cc0a8",
-        "order_id": "ad1bc71b-4609-4118-bd04-c7903ac77851",
-        "time": "2026-11-11T14:35:50.585279Z",
-        "symbol": "EWG",
-        "side": "sell",
-        "qty": 16.0,
-        "price": 42.64
-      },
-      {
-        "execution_id": "20261111093411015::9298a091-63ee-4086-89be-bb2a724a0477",
-        "order_id": "973edfc9-7caa-4eba-a333-7c7d1efc8447",
-        "time": "2026-11-11T14:34:11.015301Z",
-        "symbol": "EZU",
-        "side": "sell",
-        "qty": 62.0,
-        "price": 67.23
-      },
-      {
-        "execution_id": "20261111093331348::f299bd8a-864c-4c9a-92ae-7a0a557504a6",
-        "order_id": "1d973678-c16e-44e8-bd2c-16e041e32c0e",
-        "time": "2026-11-11T14:33:31.348864Z",
-        "symbol": "EWG",
-        "side": "buy",
-        "qty": 63.0,
-        "price": 42.69
-      },
-      {
-        "execution_id": "20261111093249165::1ffb0598-df3d-49de-869d-6451c0dc173e",
-        "order_id": "d91ae24a-8905-4d47-834f-4825a2caade1",
-        "time": "2026-11-11T14:32:49.165572Z",
-        "symbol": "EWU",
-        "side": "buy",
-        "qty": 100.0,
-        "price": 47.6
-      },
-      {
-        "execution_id": "20261111093220180::cfcda186-1d64-46f4-be66-009565af3c50",
-        "order_id": "369f0482-20e6-4af2-9b8c-765820cc848a",
-        "time": "2026-11-11T14:32:20.180695Z",
-        "symbol": "EZU",
-        "side": "buy",
-        "qty": 62.0,
-        "price": 67.5
       }
     ],
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-14T00:05:05.020165+00:00",
+    "updated_at": "2026-12-14T14:47:06.461454+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -7353,12 +7117,12 @@
     "entry_blocked": false,
     "reason": "",
     "liquidating": null,
-    "daily_pnl_pct": 0.0,
-    "market_open": false,
-    "open_positions": 0,
+    "daily_pnl_pct": -0.006,
+    "market_open": true,
+    "open_positions": 1,
     "actions": {},
     "errors": [],
-    "verified_stops": 0,
+    "verified_stops": 1,
     "baseline_equity": 106594.48,
     "peak_equity": 110658.87,
     "allocations": {
@@ -7369,47 +7133,55 @@
     "signals": {
       "IWM": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
       },
       "EWU": {
-        "signal": "buy",
-        "age_seconds": 52
+        "signal": "sell",
+        "age_seconds": 18
       },
       "EWG": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
       },
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 53
+        "age_seconds": 19
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 53
+        "age_seconds": 19
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 19
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
       },
       "DIA": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 18
+      },
+      "AVGO": {
+        "signal": "buy",
+        "age_seconds": 29
+      },
+      "TSLA": {
+        "signal": "buy",
+        "age_seconds": 29
       }
     },
     "state_persistent": true,
@@ -7417,35 +7189,38 @@
     "category_budgets": {
       "HIGH RISK": {
         "fraction": 0.25,
-        "daily_cap": 26648.62,
+        "daily_cap": 26647.06,
         "committed": 0.0,
-        "remaining": 26648.62,
+        "remaining": 26647.06,
         "exposure": 0
       },
       "LOW RISK": {
         "fraction": 0.5,
-        "daily_cap": 53297.24,
-        "committed": 0.0,
-        "remaining": 53297.24,
+        "daily_cap": 53294.12,
+        "committed": 4838.08,
+        "remaining": 48456.04,
         "exposure": 0
       },
       "ACTIVE STOCK EXPERIMENT": {
         "fraction": 0.05,
-        "daily_cap": 5329.72,
-        "committed": 0.0,
-        "remaining": 5329.72,
-        "exposure": 0
+        "daily_cap": 5329.41,
+        "committed": 731.92,
+        "remaining": 4597.49,
+        "exposure": 365.51
       }
     },
     "reserve_fraction": 0.2,
     "budget_migration_unknown": false,
     "experiment": {
-      "status": "waiting for next eligible market opening",
+      "status": "collecting completed-minute opening breakouts",
       "feed": "iex",
-      "updated_at": "2026-12-14T00:04:54.866254+00:00",
+      "updated_at": "2026-12-14T14:46:37.936992+00:00",
       "history_symbols": 20,
       "errors": [],
-      "eligible_signals": []
+      "eligible_signals": [
+        "AVGO",
+        "TSLA"
+      ]
     },
     "connection_paused": false,
     "protection_repairing": false,
