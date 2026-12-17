@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T16:52:24.877510+00:00",
-  "market_open": true,
+  "last_updated": "2026-12-17T21:01:59.390220+00:00",
+  "market_open": false,
   "account": {
-    "equity": 106555.76,
-    "cash": 105550.12,
-    "buying_power": 425016.26,
+    "equity": 106548.87,
+    "cash": 106548.87,
+    "buying_power": 426195.48,
     "last_equity": 106561.62,
-    "day_pnl": -5.86,
-    "day_pnl_pct": -0.005,
+    "day_pnl": -12.75,
+    "day_pnl_pct": -0.012,
     "starting_balance": 100000.0
   },
   "scenarios": {
@@ -93,40 +93,26 @@
       "max_drawdown_pct": 0.2,
       "starting_equity": 100000.0,
       "max_account_loss_pct": 0.1,
-      "positions": {
-        "UBER": {
-          "qty": 17.0,
-          "entry_price": 59.5,
-          "market_value": 1005.635,
-          "unrealized_pnl": -5.865,
-          "unrealized_pnl_pct": -0.58,
-          "current_price": 59.155,
-          "previous_close": 58.3
-        }
-      },
-      "market_value": 1005.63,
-      "unrealized_pnl": -5.87,
-      "day_pnl": -5.87,
+      "positions": {},
+      "market_value": 0,
+      "unrealized_pnl": 0,
+      "day_pnl": -12.75,
       "market_date": "2026-12-17",
       "daily_buy_executions": 2,
-      "daily_sell_executions": 0,
+      "daily_sell_executions": 3,
       "daily_symbols": [
         {
           "symbol": "UBER",
-          "day_pnl": -5.87,
+          "day_pnl": -12.75,
           "start_qty": 0.0,
-          "current_qty": 17.0,
+          "current_qty": 0.0,
           "previous_close": 58.3,
-          "execution_count": 2
+          "execution_count": 5
         }
       ]
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-29T09:18:40.473561+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-29T09:47:43.480973+00:00",
       "equity": 107290.64
@@ -2122,9 +2108,40 @@
     {
       "ts": "2026-12-17T16:52:24.877510+00:00",
       "equity": 106555.76
+    },
+    {
+      "ts": "2026-12-17T21:01:59.390220+00:00",
+      "equity": 106548.87
     }
   ],
   "recent_trades": [
+    {
+      "execution_id": "20261217155537715::0c677d1c-ac9a-400d-a401-20c5fac80cb9",
+      "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+      "time": "2026-12-17T20:55:37.715485Z",
+      "symbol": "UBER",
+      "side": "sell",
+      "qty": 4.0,
+      "price": 58.75
+    },
+    {
+      "execution_id": "20261217155535954::63572c79-28af-4499-a38d-5c30ea8500c3",
+      "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+      "time": "2026-12-17T20:55:35.954919Z",
+      "symbol": "UBER",
+      "side": "sell",
+      "qty": 5.0,
+      "price": 58.75
+    },
+    {
+      "execution_id": "20261217155535037::83a7ac55-dcc8-4945-9158-cff6c811a469",
+      "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+      "time": "2026-12-17T20:55:35.037756Z",
+      "symbol": "UBER",
+      "side": "sell",
+      "qty": 8.0,
+      "price": 58.75
+    },
     {
       "execution_id": "20261217094213113::afeee1d7-9443-491d-a993-12e63536ef4b",
       "order_id": "12487998-31c0-4ecf-b873-81b9827e5a2b",
@@ -3352,14 +3369,14 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-17T16:52:26.272573+00:00",
-    "verdict": "promising",
+    "generated_at": "2026-12-17T21:02:01.533696+00:00",
+    "verdict": "needs_attention",
     "good_enough": false,
-    "summary": "Safeguards look healthy, but more live history is needed.",
+    "summary": "Liquidation completed, but today's original trigger is unverified.",
     "cadence": {
       "uses_daily_bars": true,
       "guaranteed_daily_trade": false,
-      "fills_today": 2,
+      "fills_today": 5,
       "active_days": 19,
       "observed_weekdays": 24,
       "active_day_pct": 79.2,
@@ -3402,18 +3419,18 @@
         },
         {
           "date": "2026-12-17",
-          "fills": 2
+          "fills": 5
         }
       ],
       "explanation": "The engine checks daily momentum. It may hold or make no trade; daily profit and daily fills are not guaranteed."
     },
     "execution": {
-      "recent_fill_count": 129,
-      "sell_fill_count": 82,
+      "recent_fill_count": 132,
+      "sell_fill_count": 85,
       "churn_count": 0,
       "churn_events": [],
-      "open_positions": 1,
-      "protected_positions": 1,
+      "open_positions": 0,
+      "protected_positions": 0,
       "simple_buy_orders": 0,
       "bracket_buy_orders": 12
     },
@@ -3422,13 +3439,13 @@
         "key": "live_evidence",
         "label": "Enough live evidence",
         "status": "warn",
-        "detail": "24 observed trading days and 82 sell fills. Too early to judge live profitability reliably."
+        "detail": "24 observed trading days and 85 sell fills. Too early to judge live profitability reliably."
       },
       {
         "key": "risk_protection",
         "label": "Broker-side protection",
         "status": "good",
-        "detail": "1 of 1 open positions have an active broker-side stop order. Recent filled buys: 12 bracket/OTO, 0 simple."
+        "detail": "0 of 0 open positions have an active broker-side stop order. Recent filled buys: 12 bracket/OTO, 0 simple."
       },
       {
         "key": "execution_churn",
@@ -3451,8 +3468,8 @@
       {
         "key": "account_controller",
         "label": "Account-wide loss control",
-        "status": "good",
-        "detail": "Paper controller checking risk"
+        "status": "warn",
+        "detail": "Liquidation completed, but today's original trigger is unverified."
       }
     ]
   },
@@ -3460,7 +3477,7 @@
   "daily_accounting": {
     "status": "calculated",
     "market_date": "2026-12-17",
-    "generated_at": "2026-12-17T16:52:26.138457+00:00",
+    "generated_at": "2026-12-17T21:02:01.107441+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
@@ -3477,27 +3494,54 @@
         "daily_symbols": []
       },
       "experiment": {
-        "day_pnl": -5.87,
+        "day_pnl": -12.75,
         "market_date": "2026-12-17",
         "daily_buy_executions": 2,
-        "daily_sell_executions": 0,
+        "daily_sell_executions": 3,
         "daily_symbols": [
           {
             "symbol": "UBER",
-            "day_pnl": -5.87,
+            "day_pnl": -12.75,
             "start_qty": 0.0,
-            "current_qty": 17.0,
+            "current_qty": 0.0,
             "previous_close": 58.3,
-            "execution_count": 2
+            "execution_count": 5
           }
         ]
       }
     },
-    "portfolio_day_pnl": -5.87,
-    "unallocated_day_pnl": 0.01,
+    "portfolio_day_pnl": -12.75,
+    "unallocated_day_pnl": 0.0,
     "buy_executions": 2,
-    "sell_executions": 0,
+    "sell_executions": 3,
     "executions": [
+      {
+        "execution_id": "20261217155537715::0c677d1c-ac9a-400d-a401-20c5fac80cb9",
+        "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+        "time": "2026-12-17T20:55:37.715485Z",
+        "symbol": "UBER",
+        "side": "sell",
+        "qty": 4.0,
+        "price": 58.75
+      },
+      {
+        "execution_id": "20261217155535954::63572c79-28af-4499-a38d-5c30ea8500c3",
+        "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+        "time": "2026-12-17T20:55:35.954919Z",
+        "symbol": "UBER",
+        "side": "sell",
+        "qty": 5.0,
+        "price": 58.75
+      },
+      {
+        "execution_id": "20261217155535037::83a7ac55-dcc8-4945-9158-cff6c811a469",
+        "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+        "time": "2026-12-17T20:55:35.037756Z",
+        "symbol": "UBER",
+        "side": "sell",
+        "qty": 8.0,
+        "price": 58.75
+      },
       {
         "execution_id": "20261217094213113::afeee1d7-9443-491d-a993-12e63536ef4b",
         "order_id": "12487998-31c0-4ecf-b873-81b9827e5a2b",
@@ -3522,21 +3566,48 @@
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-17T16:52:26.172226+00:00",
+    "past_days_updated_at": "2026-12-17T21:02:01.190456+00:00",
     "coverage_start": "2026-11-15",
     "days": [
       {
         "date": "2026-12-17",
-        "equity": 106555.76,
-        "day_change": -5.86,
-        "day_change_pct": -0.005,
-        "status": "intraday",
+        "equity": 106548.87,
+        "day_change": -12.75,
+        "day_change_pct": -0.012,
+        "status": "latest",
         "executions_complete": true,
         "buys": 2,
-        "sells": 0,
-        "execution_count": 2,
-        "order_count": 1,
+        "sells": 3,
+        "execution_count": 5,
+        "order_count": 2,
         "executions": [
+          {
+            "execution_id": "20261217155537715::0c677d1c-ac9a-400d-a401-20c5fac80cb9",
+            "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+            "time": "2026-12-17T20:55:37.715485Z",
+            "symbol": "UBER",
+            "side": "sell",
+            "qty": 4.0,
+            "price": 58.75
+          },
+          {
+            "execution_id": "20261217155535954::63572c79-28af-4499-a38d-5c30ea8500c3",
+            "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+            "time": "2026-12-17T20:55:35.954919Z",
+            "symbol": "UBER",
+            "side": "sell",
+            "qty": 5.0,
+            "price": 58.75
+          },
+          {
+            "execution_id": "20261217155535037::83a7ac55-dcc8-4945-9158-cff6c811a469",
+            "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+            "time": "2026-12-17T20:55:35.037756Z",
+            "symbol": "UBER",
+            "side": "sell",
+            "qty": 8.0,
+            "price": 58.75
+          },
           {
             "execution_id": "20261217094213113::afeee1d7-9443-491d-a993-12e63536ef4b",
             "order_id": "12487998-31c0-4ecf-b873-81b9827e5a2b",
@@ -5007,6 +5078,33 @@
     ],
     "executions": [
       {
+        "execution_id": "20261217155537715::0c677d1c-ac9a-400d-a401-20c5fac80cb9",
+        "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+        "time": "2026-12-17T20:55:37.715485Z",
+        "symbol": "UBER",
+        "side": "sell",
+        "qty": 4.0,
+        "price": 58.75
+      },
+      {
+        "execution_id": "20261217155535954::63572c79-28af-4499-a38d-5c30ea8500c3",
+        "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+        "time": "2026-12-17T20:55:35.954919Z",
+        "symbol": "UBER",
+        "side": "sell",
+        "qty": 5.0,
+        "price": 58.75
+      },
+      {
+        "execution_id": "20261217155535037::83a7ac55-dcc8-4945-9158-cff6c811a469",
+        "order_id": "c9bfd062-6539-4cc5-ae7d-baa5626f3587",
+        "time": "2026-12-17T20:55:35.037756Z",
+        "symbol": "UBER",
+        "side": "sell",
+        "qty": 8.0,
+        "price": 58.75
+      },
+      {
         "execution_id": "20261217094213113::afeee1d7-9443-491d-a993-12e63536ef4b",
         "order_id": "12487998-31c0-4ecf-b873-81b9827e5a2b",
         "time": "2026-12-17T14:42:13.113013Z",
@@ -6171,7 +6269,7 @@
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-17T16:52:21.986630+00:00",
+    "updated_at": "2026-12-17T21:01:52.274422+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -6181,15 +6279,15 @@
       "max_account_loss_pct": 0.1,
       "max_drawdown_pct": 0.1
     },
-    "entry_blocked": false,
-    "reason": "",
+    "entry_blocked": true,
+    "reason": "liquidation confirmed; no re-entry today",
     "liquidating": null,
-    "daily_pnl_pct": -0.005,
-    "market_open": true,
-    "open_positions": 1,
+    "daily_pnl_pct": -0.012,
+    "market_open": false,
+    "open_positions": 0,
     "actions": {},
     "errors": [],
-    "verified_stops": 1,
+    "verified_stops": 0,
     "baseline_equity": 106561.62,
     "peak_equity": 110658.87,
     "allocations": {
@@ -6200,47 +6298,47 @@
     "signals": {
       "IWM": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       },
       "EWU": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       },
       "EWG": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       },
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 26
+        "age_seconds": 60
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 26
+        "age_seconds": 60
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 26
+        "age_seconds": 60
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 60
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       },
       "DIA": {
         "signal": "sell",
-        "age_seconds": 25
+        "age_seconds": 59
       }
     },
     "state_persistent": true,
@@ -6248,24 +6346,24 @@
     "category_budgets": {
       "HIGH RISK": {
         "fraction": 0.25,
-        "daily_cap": 26638.94,
+        "daily_cap": 26637.21,
         "committed": 0.0,
-        "remaining": 26638.94,
+        "remaining": 26637.21,
         "exposure": 0
       },
       "LOW RISK": {
         "fraction": 0.5,
-        "daily_cap": 53277.88,
+        "daily_cap": 53274.43,
         "committed": 0.0,
-        "remaining": 53277.88,
+        "remaining": 53274.43,
         "exposure": 0
       },
       "ACTIVE STOCK EXPERIMENT": {
         "fraction": 0.05,
-        "daily_cap": 5327.78,
+        "daily_cap": 5327.44,
         "committed": 1012.52,
-        "remaining": 4315.26,
-        "exposure": 1005.63
+        "remaining": 4314.92,
+        "exposure": 0
       }
     },
     "reserve_fraction": 0.2,
@@ -6273,7 +6371,7 @@
     "experiment": {
       "status": "waiting for next eligible market opening",
       "feed": "iex",
-      "updated_at": "2026-12-17T16:52:21.114185+00:00",
+      "updated_at": "2026-12-17T21:01:29.182801+00:00",
       "history_symbols": 20,
       "errors": [],
       "eligible_signals": [
