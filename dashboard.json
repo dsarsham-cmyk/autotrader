@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T18:10:44.701857+00:00",
-  "market_open": true,
+  "last_updated": "2026-12-22T23:28:48.050476+00:00",
+  "market_open": false,
   "account": {
     "equity": 106545.95,
     "cash": 106545.95,
@@ -104,10 +104,6 @@
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-29T20:45:42.954085+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-29T21:16:30.520591+00:00",
       "equity": 107290.64
@@ -2103,6 +2099,10 @@
     {
       "ts": "2026-12-22T18:10:44.701857+00:00",
       "equity": 106545.95
+    },
+    {
+      "ts": "2026-12-22T23:28:48.050476+00:00",
+      "equity": 106545.95
     }
   ],
   "recent_trades": [
@@ -3099,10 +3099,10 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-22T18:10:48.051702+00:00",
-    "verdict": "promising",
+    "generated_at": "2026-12-22T23:28:50.192284+00:00",
+    "verdict": "needs_attention",
     "good_enough": false,
-    "summary": "Safeguards look healthy, but more live history is needed.",
+    "summary": "Liquidation completed, but today's original trigger is unverified.",
     "cadence": {
       "uses_daily_bars": true,
       "guaranteed_daily_trade": false,
@@ -3198,8 +3198,8 @@
       {
         "key": "account_controller",
         "label": "Account-wide loss control",
-        "status": "good",
-        "detail": "Paper controller checking risk"
+        "status": "warn",
+        "detail": "Liquidation completed, but today's original trigger is unverified."
       }
     ]
   },
@@ -3207,7 +3207,7 @@
   "daily_accounting": {
     "status": "calculated",
     "market_date": "2026-12-22",
-    "generated_at": "2026-12-22T18:10:47.706600+00:00",
+    "generated_at": "2026-12-22T23:28:49.434745+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
@@ -3241,7 +3241,7 @@
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-22T18:10:47.787306+00:00",
+    "past_days_updated_at": "2026-12-22T23:28:49.586889+00:00",
     "coverage_start": "2026-11-20",
     "days": [
       {
@@ -3249,7 +3249,7 @@
         "equity": 106545.95,
         "day_change": 0.0,
         "day_change_pct": 0.0,
-        "status": "intraday",
+        "status": "latest",
         "executions_complete": true,
         "buys": 0,
         "sells": 0,
@@ -5406,7 +5406,7 @@
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-22T18:10:40.394881+00:00",
+    "updated_at": "2026-12-22T23:28:40.616583+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -5416,11 +5416,11 @@
       "max_account_loss_pct": 0.1,
       "max_drawdown_pct": 0.1
     },
-    "entry_blocked": false,
-    "reason": "",
+    "entry_blocked": true,
+    "reason": "liquidation confirmed; no re-entry today",
     "liquidating": null,
     "daily_pnl_pct": 0.0,
-    "market_open": true,
+    "market_open": false,
     "open_positions": 0,
     "actions": {},
     "errors": [],
@@ -5435,47 +5435,47 @@
     "signals": {
       "IWM": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "EWU": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "EWG": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 53
+        "age_seconds": 35
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 53
+        "age_seconds": 34
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 53
+        "age_seconds": 34
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       },
       "DIA": {
         "signal": "sell",
-        "age_seconds": 52
+        "age_seconds": 34
       }
     },
     "state_persistent": true,
@@ -5508,7 +5508,7 @@
     "experiment": {
       "status": "waiting for next eligible market opening",
       "feed": "iex",
-      "updated_at": "2026-12-22T18:10:32.240369+00:00",
+      "updated_at": "2026-12-22T23:28:21.220363+00:00",
       "history_symbols": 20,
       "errors": [],
       "eligible_signals": []
