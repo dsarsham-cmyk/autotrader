@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:20:29.817490+00:00",
+  "last_updated": "2026-12-25T22:06:59.356470+00:00",
   "market_open": false,
   "account": {
     "equity": 106542.38,
@@ -104,10 +104,6 @@
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-30T02:45:15.779325+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-30T03:18:06.031657+00:00",
       "equity": 107290.64
@@ -2103,6 +2099,10 @@
     {
       "ts": "2026-12-25T17:20:29.817490+00:00",
       "equity": 106542.38
+    },
+    {
+      "ts": "2026-12-25T22:06:59.356470+00:00",
+      "equity": 106542.38
     }
   ],
   "recent_trades": [
@@ -3261,7 +3261,7 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-25T17:20:30.915674+00:00",
+    "generated_at": "2026-12-25T22:07:02.336537+00:00",
     "verdict": "promising",
     "good_enough": false,
     "summary": "Safeguards look healthy, but more live history is needed.",
@@ -3369,7 +3369,7 @@
   "daily_accounting": {
     "status": "calculated",
     "market_date": "2026-12-25",
-    "generated_at": "2026-12-25T17:20:30.598032+00:00",
+    "generated_at": "2026-12-25T22:07:02.150050+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
@@ -3403,7 +3403,7 @@
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-25T17:20:30.636187+00:00",
+    "past_days_updated_at": "2026-12-25T22:07:02.191311+00:00",
     "coverage_start": "2026-11-23",
     "days": [
       {
@@ -5919,7 +5919,7 @@
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-25T17:20:25.564232+00:00",
+    "updated_at": "2026-12-25T22:06:55.824365+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -5948,47 +5948,47 @@
     "signals": {
       "IWM": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 56
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 56
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 56
       },
       "EWU": {
         "signal": "buy",
-        "age_seconds": 34
+        "age_seconds": 56
       },
       "EWG": {
         "signal": "buy",
-        "age_seconds": 34
+        "age_seconds": 56
       },
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 35
+        "age_seconds": 57
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 57
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 57
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 57
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 57
       },
       "DIA": {
         "signal": "sell",
-        "age_seconds": 34
+        "age_seconds": 57
       }
     },
     "state_persistent": true,
@@ -6021,7 +6021,7 @@
     "experiment": {
       "status": "waiting for next eligible market opening",
       "feed": "iex",
-      "updated_at": "2026-12-25T17:20:04.283467+00:00",
+      "updated_at": "2026-12-25T22:06:44.210676+00:00",
       "history_symbols": 20,
       "errors": [],
       "eligible_signals": []
