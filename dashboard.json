@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T02:33:48.479646+00:00",
+  "last_updated": "2026-12-26T09:38:42.639592+00:00",
   "market_open": false,
   "account": {
     "equity": 106542.38,
@@ -29,7 +29,7 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-25",
+      "market_date": "2026-12-26",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
@@ -57,7 +57,7 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-25",
+      "market_date": "2026-12-26",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
@@ -97,17 +97,13 @@
       "market_value": 0,
       "unrealized_pnl": 0,
       "day_pnl": 0.0,
-      "market_date": "2026-12-25",
+      "market_date": "2026-12-26",
       "daily_buy_executions": 0,
       "daily_sell_executions": 0,
       "daily_symbols": []
     }
   },
   "equity_history": [
-    {
-      "ts": "2026-09-30T03:47:13.668387+00:00",
-      "equity": 107290.64
-    },
     {
       "ts": "2026-09-30T04:18:51.460974+00:00",
       "equity": 107290.64
@@ -2103,6 +2099,10 @@
     {
       "ts": "2026-12-26T02:33:48.479646+00:00",
       "equity": 106542.38
+    },
+    {
+      "ts": "2026-12-26T09:38:42.639592+00:00",
+      "equity": 106542.38
     }
   ],
   "recent_trades": [
@@ -3149,51 +3149,6 @@
       "side": "buy",
       "qty": 13.0,
       "price": 47.63
-    },
-    {
-      "execution_id": "20261123155536452::5b01956f-15e9-4e34-a3f5-539a524ce6b9",
-      "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-      "time": "2026-11-23T20:55:36.452161Z",
-      "symbol": "NVDA",
-      "side": "sell",
-      "qty": 1.0,
-      "price": 164.34
-    },
-    {
-      "execution_id": "20261123155534181::0b21802e-71ae-45f1-b0a8-f4f5607c568f",
-      "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-      "time": "2026-11-23T20:55:34.181321Z",
-      "symbol": "NVDA",
-      "side": "sell",
-      "qty": 1.0,
-      "price": 164.35
-    },
-    {
-      "execution_id": "20261123155532713::23687dbe-4b5a-41e9-8d6f-a7b4ca0c4886",
-      "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-      "time": "2026-11-23T20:55:32.713811Z",
-      "symbol": "NVDA",
-      "side": "sell",
-      "qty": 4.0,
-      "price": 164.3
-    },
-    {
-      "execution_id": "20261123095823681::c4fe08cf-b73f-41c5-b4ee-ab374db080d8",
-      "order_id": "570c0670-fffc-4417-a2a3-2cbda991b1d5",
-      "time": "2026-11-23T14:58:23.681375Z",
-      "symbol": "NVDA",
-      "side": "buy",
-      "qty": 4.0,
-      "price": 166.68
-    },
-    {
-      "execution_id": "20261123095822546::af131e4c-f9ee-4a57-9cd3-c76a92cc4b47",
-      "order_id": "570c0670-fffc-4417-a2a3-2cbda991b1d5",
-      "time": "2026-11-23T14:58:22.546591Z",
-      "symbol": "NVDA",
-      "side": "buy",
-      "qty": 2.0,
-      "price": 166.73
     }
   ],
   "backtest": {
@@ -3261,7 +3216,7 @@
     }
   },
   "audit": {
-    "generated_at": "2026-12-26T02:33:50.006724+00:00",
+    "generated_at": "2026-12-26T09:38:44.686631+00:00",
     "verdict": "promising",
     "good_enough": false,
     "summary": "Safeguards look healthy, but more live history is needed.",
@@ -3269,9 +3224,9 @@
       "uses_daily_bars": true,
       "guaranteed_daily_trade": false,
       "fills_today": 0,
-      "active_days": 17,
-      "observed_weekdays": 25,
-      "active_day_pct": 68.0,
+      "active_days": 16,
+      "observed_weekdays": 23,
+      "active_day_pct": 69.6,
       "calendar": [
         {
           "date": "2026-12-14",
@@ -3317,8 +3272,8 @@
       "explanation": "The engine checks daily momentum. It may hold or make no trade; daily profit and daily fills are not guaranteed."
     },
     "execution": {
-      "recent_fill_count": 121,
-      "sell_fill_count": 77,
+      "recent_fill_count": 116,
+      "sell_fill_count": 74,
       "churn_count": 0,
       "churn_events": [],
       "open_positions": 0,
@@ -3331,7 +3286,7 @@
         "key": "live_evidence",
         "label": "Enough live evidence",
         "status": "warn",
-        "detail": "25 observed trading days and 77 sell fills. Too early to judge live profitability reliably."
+        "detail": "23 observed trading days and 74 sell fills. Too early to judge live profitability reliably."
       },
       {
         "key": "risk_protection",
@@ -3368,26 +3323,26 @@
   "positions_status": "available",
   "daily_accounting": {
     "status": "calculated",
-    "market_date": "2026-12-25",
-    "generated_at": "2026-12-26T02:33:49.879636+00:00",
+    "market_date": "2026-12-26",
+    "generated_at": "2026-12-26T09:38:44.281912+00:00",
     "portfolios": {
       "high": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-25",
+        "market_date": "2026-12-26",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
       },
       "low": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-25",
+        "market_date": "2026-12-26",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
       },
       "experiment": {
         "day_pnl": 0.0,
-        "market_date": "2026-12-25",
+        "market_date": "2026-12-26",
         "daily_buy_executions": 0,
         "daily_sell_executions": 0,
         "daily_symbols": []
@@ -3403,11 +3358,11 @@
   "account_history": {
     "status": "available",
     "timezone": "America/New_York",
-    "past_days_updated_at": "2026-12-26T02:33:49.906944+00:00",
-    "coverage_start": "2026-11-23",
+    "past_days_updated_at": "2026-12-26T09:38:44.346148+00:00",
+    "coverage_start": "2026-11-24",
     "days": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "equity": 106542.38,
         "day_change": 0.0,
         "day_change_pct": 0.0,
@@ -4764,65 +4719,6 @@
         "execution_count": 0,
         "order_count": 0,
         "executions": []
-      },
-      {
-        "date": "2026-11-23",
-        "equity": null,
-        "day_change": null,
-        "day_change_pct": null,
-        "status": "missing_equity",
-        "executions_complete": true,
-        "buys": 2,
-        "sells": 3,
-        "execution_count": 5,
-        "order_count": 2,
-        "executions": [
-          {
-            "execution_id": "20261123155536452::5b01956f-15e9-4e34-a3f5-539a524ce6b9",
-            "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-            "time": "2026-11-23T20:55:36.452161Z",
-            "symbol": "NVDA",
-            "side": "sell",
-            "qty": 1.0,
-            "price": 164.34
-          },
-          {
-            "execution_id": "20261123155534181::0b21802e-71ae-45f1-b0a8-f4f5607c568f",
-            "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-            "time": "2026-11-23T20:55:34.181321Z",
-            "symbol": "NVDA",
-            "side": "sell",
-            "qty": 1.0,
-            "price": 164.35
-          },
-          {
-            "execution_id": "20261123155532713::23687dbe-4b5a-41e9-8d6f-a7b4ca0c4886",
-            "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-            "time": "2026-11-23T20:55:32.713811Z",
-            "symbol": "NVDA",
-            "side": "sell",
-            "qty": 4.0,
-            "price": 164.3
-          },
-          {
-            "execution_id": "20261123095823681::c4fe08cf-b73f-41c5-b4ee-ab374db080d8",
-            "order_id": "570c0670-fffc-4417-a2a3-2cbda991b1d5",
-            "time": "2026-11-23T14:58:23.681375Z",
-            "symbol": "NVDA",
-            "side": "buy",
-            "qty": 4.0,
-            "price": 166.68
-          },
-          {
-            "execution_id": "20261123095822546::af131e4c-f9ee-4a57-9cd3-c76a92cc4b47",
-            "order_id": "570c0670-fffc-4417-a2a3-2cbda991b1d5",
-            "time": "2026-11-23T14:58:22.546591Z",
-            "symbol": "NVDA",
-            "side": "buy",
-            "qty": 2.0,
-            "price": 166.73
-          }
-        ]
       }
     ],
     "executions": [
@@ -5869,57 +5765,12 @@
         "side": "buy",
         "qty": 13.0,
         "price": 47.63
-      },
-      {
-        "execution_id": "20261123155536452::5b01956f-15e9-4e34-a3f5-539a524ce6b9",
-        "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-        "time": "2026-11-23T20:55:36.452161Z",
-        "symbol": "NVDA",
-        "side": "sell",
-        "qty": 1.0,
-        "price": 164.34
-      },
-      {
-        "execution_id": "20261123155534181::0b21802e-71ae-45f1-b0a8-f4f5607c568f",
-        "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-        "time": "2026-11-23T20:55:34.181321Z",
-        "symbol": "NVDA",
-        "side": "sell",
-        "qty": 1.0,
-        "price": 164.35
-      },
-      {
-        "execution_id": "20261123155532713::23687dbe-4b5a-41e9-8d6f-a7b4ca0c4886",
-        "order_id": "a9997698-9111-48c0-95ad-59439ff507a7",
-        "time": "2026-11-23T20:55:32.713811Z",
-        "symbol": "NVDA",
-        "side": "sell",
-        "qty": 4.0,
-        "price": 164.3
-      },
-      {
-        "execution_id": "20261123095823681::c4fe08cf-b73f-41c5-b4ee-ab374db080d8",
-        "order_id": "570c0670-fffc-4417-a2a3-2cbda991b1d5",
-        "time": "2026-11-23T14:58:23.681375Z",
-        "symbol": "NVDA",
-        "side": "buy",
-        "qty": 4.0,
-        "price": 166.68
-      },
-      {
-        "execution_id": "20261123095822546::af131e4c-f9ee-4a57-9cd3-c76a92cc4b47",
-        "order_id": "570c0670-fffc-4417-a2a3-2cbda991b1d5",
-        "time": "2026-11-23T14:58:22.546591Z",
-        "symbol": "NVDA",
-        "side": "buy",
-        "qty": 2.0,
-        "price": 166.73
       }
     ],
     "note": "Daily account equity change, not guaranteed realized profit. Includes holdings' price changes and may include transfers or other account adjustments. First funded observation is a baseline. Partial fills count as separate executions. Past portfolio attribution and historical open-position lists are not reconstructed."
   },
   "safety": {
-    "updated_at": "2026-12-26T02:33:46.131370+00:00",
+    "updated_at": "2026-12-26T09:38:36.660740+00:00",
     "mode": "paper",
     "policy": {
       "entry_loss_limit_pct": 0.005,
@@ -5948,47 +5799,47 @@
     "signals": {
       "IWM": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 31
       },
       "EWJ": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 31
       },
       "EZU": {
         "signal": "sell",
-        "age_seconds": 47
+        "age_seconds": 31
       },
       "EWU": {
         "signal": "buy",
-        "age_seconds": 47
+        "age_seconds": 31
       },
       "EWG": {
         "signal": "buy",
-        "age_seconds": 47
+        "age_seconds": 31
       },
       "TQQQ": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 32
       },
       "SPXL": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 32
       },
       "SOXL": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 31
       },
       "QQQ": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 31
       },
       "SPY": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 31
       },
       "DIA": {
         "signal": "sell",
-        "age_seconds": 48
+        "age_seconds": 31
       }
     },
     "state_persistent": true,
@@ -6021,7 +5872,7 @@
     "experiment": {
       "status": "waiting for next eligible market opening",
       "feed": "iex",
-      "updated_at": "2026-12-26T02:33:22.202715+00:00",
+      "updated_at": "2026-12-26T09:38:24.053428+00:00",
       "history_symbols": 20,
       "errors": [],
       "eligible_signals": []
